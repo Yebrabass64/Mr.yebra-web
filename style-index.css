@@ -57,7 +57,7 @@ body.index-page {
 .hero-content .song-title {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
-  font-size: min(56px, 12vw);
+  font-size: min(50px, 11vw);
   font-weight: 600;
   color: #ffffff;
 
