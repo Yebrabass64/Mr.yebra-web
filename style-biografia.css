@@ -1,29 +1,15 @@
-/* Fondo metalizado multicolor inspirado en la portada */
+/* Fondo visual inspirado en la portada */
 body.biografia-page {
-  background:
-    radial-gradient(ellipse at 18% 25%,
-      rgba(65, 155, 195, 0.48) 0%,
-      transparent 42%),
+  background-image: url('omg/fondobiografia.webp');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 
-    radial-gradient(ellipse at 82% 18%,
-      rgba(220, 178, 125, 0.38) 0%,
-      transparent 38%),
-
-    radial-gradient(ellipse at 72% 75%,
-      rgba(70, 165, 190, 0.42) 0%,
-      transparent 45%),
-
-    radial-gradient(ellipse at 30% 85%,
-      rgba(105, 145, 180, 0.38) 0%,
-      transparent 42%),
-
-    linear-gradient(
-      135deg,
-      #AFC9D5 0%,
-      #D9E5E9 35%,
-      #B8D1DC 65%,
-      #DCE7EA 100%
-    );
+  color: #222;
+  font-family: 'Orbitron', sans-serif;
+  padding-top: 100px;
+}
 
   background-attachment: fixed;
   color: #222;
