@@ -1,6 +1,15 @@
-/* Fondo gris intermedio */
+/* Fondo metalizado azul hielo */
 body.biografia-page {
-  background: #f5f5f5;
+  background: linear-gradient(
+    135deg,
+    #C9DFE9 0%,
+    #F4F8FA 25%,
+    #D5E8EF 50%,
+    #F7FAFB 75%,
+    #C4DCE7 100%
+  );
+
+  background-attachment: fixed;
   color: #222;
   font-family: 'Orbitron', sans-serif;
   padding-top: 100px;
