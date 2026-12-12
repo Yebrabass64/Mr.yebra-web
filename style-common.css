@@ -125,3 +125,36 @@ html {
     height: 18px;
   }
 }
+
+/* Pantalla completa en móviles y tablets */
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body.biografia-page {
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 100vh;
+  box-sizing: border-box;
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}
+
+/* Evitar espacios laterales y cortes en horizontal */
+@media (max-width: 932px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  body.biografia-page {
+    min-height: 100vh;
+  }
+}
