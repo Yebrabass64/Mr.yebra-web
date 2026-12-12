@@ -91,6 +91,7 @@ body.biografia-page {
   cursor: pointer;
 }
 
+
 /* ======== FOTOGRAFÍA ======== */
 .bio-image {
   flex: 1;
@@ -104,9 +105,12 @@ body.biografia-page {
   display: block;
   width: 100%;
   height: auto;
+  transform: scale(1.08);
+  transform-origin: center top;
   object-fit: cover;
   border-radius: 10px;
 }
+
 
 /* ======== VERSIÓN MÓVIL ======== */
 @media (max-width: 768px) {
