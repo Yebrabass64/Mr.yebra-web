@@ -106,7 +106,7 @@ body.biografia-page {
   width: 100%;
   height: auto;
   transform: scale(1.08);
-  transform-origin: center top;
+  transform-origin: left top;
   object-fit: cover;
   border-radius: 10px;
 }
