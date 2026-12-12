@@ -1,11 +1,49 @@
-body.visuals-page {
-  background:
-  linear-gradient(rgba(237,243,250,0.50), rgba(219,231,242,0.50)),
-  url("omg/visuals.webp") center top / cover fixed;
-  font-family: 'Merriweather', serif;
-  color: #222;
-  padding-top: 100px;
+
+/* ======== FONDO DE VISUALS ======== */
+
+html {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #000;
+  scrollbar-gutter: auto;
 }
+
+body.visuals-page {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 100px;
+  box-sizing: border-box;
+
+  color: #222;
+  font-family: 'Merriweather', serif;
+  background: transparent;
+}
+
+/* Fondo a pantalla completa */
+body.visuals-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  background-image:
+    linear-gradient(
+      rgba(237,243,250,0.50),
+      rgba(219,231,242,0.50)
+    ),
+    url("omg/visuals.webp");
+
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
 
 .visuals-container {
   max-width: 1400px;
@@ -100,5 +138,24 @@ body.visuals-page {
 
   .visual-text h2 {
     font-size: 30px;
+  }
+}
+
+
+/* Ajuste específico para móvil horizontal */
+@media (max-width: 932px) and (orientation: landscape) {
+
+  html,
+  body.visuals-page {
+    width: 100%;
+    max-width: none;
+    overflow-x: hidden;
+  }
+
+  body.visuals-page::before {
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center center;
   }
 }
