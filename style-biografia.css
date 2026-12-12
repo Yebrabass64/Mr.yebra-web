@@ -1,4 +1,5 @@
-/* Fondo visual inspirado en la portada */
+
+/* ======== FONDO DE BIOGRAFÍA ======== */
 body.biografia-page {
   background-image: url('omg/fondobiografia.webp');
   background-size: cover;
@@ -9,22 +10,19 @@ body.biografia-page {
   color: #222;
   font-family: 'Orbitron', sans-serif;
   padding-top: 100px;
+  margin: 0;
 }
 
-  background-attachment: fixed;
-  color: #222;
-  font-family: 'Orbitron', sans-serif;
-  padding-top: 100px;
-}
-
-/* Contenedor principal */
+/* ======== CONTENEDOR PRINCIPAL ======== */
 .bio-container {
+  width: 100%;
   max-width: 1200px;
-  margin: auto;
+  box-sizing: border-box;
+  margin: 0 auto;
   padding: 40px 20px;
 }
 
-/* Título BIOGRAFÍA */
+/* Título BIOGRAPHY */
 .bio-container h1 {
   font-size: 2.3rem;
   font-weight: 700;
@@ -34,17 +32,22 @@ body.biografia-page {
   text-align: left;
 }
 
-/* Layout en dos columnas */
+/* ======== DISTRIBUCIÓN EN DOS COLUMNAS ======== */
 .bio-content {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 40px;
+  width: 100%;
+  box-sizing: border-box;
 }
 
-/* Panel translúcido efecto cristal */
+/* ======== PANEL TRANSLÚCIDO ======== */
 .bio-text {
   flex: 2;
+  min-width: 0;
+  box-sizing: border-box;
+
   font-size: 1.1rem;
   line-height: 1.7;
 
@@ -58,7 +61,6 @@ body.biografia-page {
   -webkit-backdrop-filter: blur(12px);
 
   border: 1px solid rgba(255, 255, 255, 0.55);
-
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
 }
 
@@ -74,22 +76,24 @@ body.biografia-page {
   cursor: pointer;
 }
 
-/* Imagen */
+/* ======== FOTOGRAFÍA ======== */
 .bio-image {
   flex: 1;
+  min-width: 0;
   display: flex;
   justify-content: center;
-  align-items: stretch;
+  align-items: flex-start;
 }
 
 .bio-image img {
+  display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
   object-fit: cover;
   border-radius: 10px;
 }
 
-/* 📱 Versión móvil */
+/* ======== VERSIÓN MÓVIL ======== */
 @media (max-width: 768px) {
   .bio-content {
     display: block;
