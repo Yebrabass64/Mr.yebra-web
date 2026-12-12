@@ -1,16 +1,41 @@
 
 /* ======== FONDO DE BIOGRAFÍA ======== */
+
+html {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #000;
+  scrollbar-gutter: auto;
+}
+
 body.biografia-page {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 100px;
+  box-sizing: border-box;
+
+  color: #222;
+  font-family: 'Orbitron', sans-serif;
+  background: transparent;
+}
+
+/* Fondo a pantalla completa */
+body.biografia-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
   background-image: url('omg/fondobiografia.webp');
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
-  background-attachment: fixed;
-
-  color: #222;
-  font-family: 'Orbitron', sans-serif;
-  padding-top: 100px;
-  margin: 0;
 }
 
 /* ======== CONTENEDOR PRINCIPAL ======== */
@@ -131,5 +156,23 @@ body.biografia-page {
   .bio-text {
     font-size: 1rem;
     line-height: 1.5;
+  }
+}
+
+/* Ajuste específico para móvil horizontal */
+@media (max-width: 932px) and (orientation: landscape) {
+
+  html,
+  body.biografia-page {
+    width: 100%;
+    max-width: none;
+    overflow-x: hidden;
+  }
+
+  body.biografia-page::before {
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center center;
   }
 }
