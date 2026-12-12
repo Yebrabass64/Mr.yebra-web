@@ -1,29 +1,45 @@
-/* =========================================================
-   PLAYLIST PAGE
-   Mr. Yebra
-   ========================================================= */
 
+/* ======== FONDO DE PLAYLIST ======== */
 
-/* ---------- Página ---------- */
-
-.playlist-page {
-
+html {
+  width: 100%;
+  min-height: 100%;
   margin: 0;
+  padding: 0;
+  background: #000;
+  scrollbar-gutter: auto;
+}
 
+body.playlist-page {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
   min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  background: transparent;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Fondo a pantalla completa */
+body.playlist-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
 
   background: linear-gradient(
     180deg,
     #8a1c28 0%,
     #4b1d2d 45%,
     #111827 100%
-);
-
-  font-family: 'Poppins', sans-serif;
-
-  overflow-x: hidden;
-
+  );
 }
+
 
 
 /* ---------- Fondo azul con diagonal ---------- */
@@ -624,4 +640,23 @@
     font-size: 18px;
     font-weight: 400;
     line-height: 1;
+}
+
+
+/* Ajuste específico para móvil horizontal */
+@media (max-width: 932px) and (orientation: landscape) {
+
+  html,
+  body.playlist-page {
+    width: 100%;
+    max-width: none;
+    overflow-x: hidden;
+  }
+
+  body.playlist-page::before {
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center center;
+  }
 }
