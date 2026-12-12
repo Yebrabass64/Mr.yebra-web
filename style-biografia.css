@@ -42,17 +42,24 @@ body.biografia-page {
   gap: 40px;
 }
 
-/* Texto */
+/* Panel translúcido efecto cristal */
 .bio-text {
-  flex: 2; /* más ancho */
+  flex: 2;
   font-size: 1.1rem;
   line-height: 1.7;
 
-  background: rgba(230, 230, 230, 0.9);
+  background: rgba(235, 242, 245, 0.78);
   color: #222;
 
   padding: 35px;
   border-radius: 12px;
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.55);
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
 }
 
 /* Botón idiomas */
