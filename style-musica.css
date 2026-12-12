@@ -1,12 +1,43 @@
-/* Fondo como biografía */
-body.musica-page {
-  background: url("omg/fondomusica.webp") no-repeat center center fixed;
-  background-size: cover;
-  font-family: 'Merriweather', Georgia, serif;
+
+/* ======== FONDO DE MÚSICA ======== */
+
+html {
+  width: 100%;
+  min-height: 100%;
   margin: 0;
-  color: #fff;
-  padding-top: 100px;
+  padding: 0;
+  background: #000;
+  scrollbar-gutter: auto;
 }
+
+body.musica-page {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 100px;
+  box-sizing: border-box;
+
+  color: #fff;
+  font-family: 'Merriweather', Georgia, serif;
+  background: transparent;
+}
+
+/* Fondo a pantalla completa */
+body.musica-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  background-image: url("omg/fondomusica.webp");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
 
 /* Contenedor general */
 .musica-container {
@@ -85,3 +116,23 @@ body.musica-page {
 .btn-listen:hover {
   background: #e68900;
 }
+
+
+/* Ajuste específico para móvil horizontal */
+@media (max-width: 932px) and (orientation: landscape) {
+
+  html,
+  body.musica-page {
+    width: 100%;
+    max-width: none;
+    overflow-x: hidden;
+  }
+
+  body.musica-page::before {
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center center;
+  }
+}
+
