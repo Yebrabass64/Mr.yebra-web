@@ -21,35 +21,33 @@ body.musica-page {
   box-sizing: border-box;
 
   color: #fff;
-  font-family: 'Merriweather', Georgia, serif;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 400;
   background: transparent;
 }
 
-/* Fondo a pantalla completa */
+/* Fondo negro a pantalla completa */
 body.musica-page::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
-
-  background-image: url("omg/fondomusica.webp");
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
+  background: #000;
 }
 
+/* ======== CONTENEDOR GENERAL ======== */
 
-/* Contenedor general */
 .musica-container {
   padding: 100px 20px 40px;
   text-align: center;
 }
 
-/* Título principal */
+/* ======== TÍTULO PRINCIPAL ======== */
+
 .discografia-title {
   font-family: 'Orbitron', sans-serif;
   font-size: 42px;
-  font-weight: 700;
+  font-weight: 400;
   text-align: center;
   margin-bottom: 50px;
   color: #ffffff;
@@ -57,7 +55,8 @@ body.musica-page::before {
   letter-spacing: 2px;
 }
 
-/* Grid de sencillos */
+/* ======== GRID DE SENCILLOS ======== */
+
 .grid-sencillos {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -66,7 +65,8 @@ body.musica-page::before {
   margin: 0 auto;
 }
 
-/* Cada sencillo */
+/* ======== CADA SENCILLO ======== */
+
 .sencillo {
   background: rgba(255, 255, 255, 0.12);
 
@@ -91,23 +91,27 @@ body.musica-page::before {
   margin: 0 auto 10px;
 }
 
-/* Título de cada sencillo */
+/* ======== TÍTULO DE CADA SENCILLO ======== */
+
 .sencillo h2 {
+  font-family: 'Orbitron', sans-serif;
   font-size: 1.1rem;
-  color: #222;
-  font-weight: 500;
+  color: #ffffff;
+  font-weight: 400;
   margin: 8px 0;
 }
 
-/* Botón escuchar */
+/* ======== BOTÓN ESCUCHAR ======== */
+
 .btn-listen {
   background: #ff9800;
   color: black;
   text-decoration: none;
   padding: 6px 18px;
   border-radius: 20px;
+  font-family: 'Orbitron', sans-serif;
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 400;
   margin-top: 6px;
   display: inline-block;
   transition: background 0.3s ease;
@@ -117,8 +121,8 @@ body.musica-page::before {
   background: #e68900;
 }
 
+/* ======== AJUSTE PARA MÓVIL HORIZONTAL ======== */
 
-/* Ajuste específico para móvil horizontal */
 @media (max-width: 932px) and (orientation: landscape) {
 
   html,
@@ -131,8 +135,6 @@ body.musica-page::before {
   body.musica-page::before {
     position: fixed;
     inset: 0;
-    background-size: cover;
-    background-position: center center;
+    background: #000;
   }
 }
-
