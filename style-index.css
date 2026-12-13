@@ -1,14 +1,16 @@
 
 /* ======== ESTILOS HOME ======== */
+
 body.index-page {
   background: #000;
   color: white;
   font-family: 'Orbitron', sans-serif;
-  padding-top: 40px;
+  padding-top: 0;
   margin: 0;
 }
 
 /* HERO */
+
 .hero {
   height: 100vh;
   background-image: var(--hero-img);
@@ -20,6 +22,7 @@ body.index-page {
 }
 
 /* CUADRO TRANSLUCIDO */
+
 .hero-content {
   position: relative;
   background: rgba(255, 255, 255, 0.06);
@@ -33,6 +36,7 @@ body.index-page {
 }
 
 /* TEXTO UPCOMING RELEASE */
+
 .hero-content .latest-release {
   font-family: 'Orbitron', sans-serif;
   font-size: 13px;
@@ -44,6 +48,7 @@ body.index-page {
 }
 
 /* TAGLINE */
+
 .hero-content .tagline {
   font-size: 20px;
   font-weight: 600;
@@ -53,6 +58,7 @@ body.index-page {
 }
 
 /* TITULO DE LA CANCION */
+
 .hero-content .song-title {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -70,6 +76,7 @@ body.index-page {
 }
 
 /* FECHA DE LANZAMIENTO */
+
 .hero-content .release-date {
   font-family: 'Orbitron', sans-serif;
   font-size: 11px;
@@ -81,6 +88,7 @@ body.index-page {
 }
 
 /* BOTON ESCUCHAR */
+
 .btn-listen {
   background: orange;
   color: white;
@@ -94,6 +102,7 @@ body.index-page {
 }
 
 /* SUSCRIPCION */
+
 .subscribe {
   background: #000;
   color: white;
@@ -117,6 +126,7 @@ body.index-page {
 }
 
 /* AJUSTES EN MOVILES */
+
 @media (max-width: 480px) {
   .hero-content {
     padding: 14px 16px 16px;
@@ -137,6 +147,7 @@ body.index-page {
 }
 
 /* MOVILES PEQUENOS */
+
 @media (max-width: 360px) {
   .hero-content {
     padding: 12px 14px;
@@ -148,6 +159,7 @@ body.index-page {
 }
 
 /* ======== ALTAVOZ PREVIEW ======== */
+
 .hero-wrapper {
   display: flex;
   align-items: center;
@@ -191,6 +203,7 @@ body.index-page {
 }
 
 /* ======== FOOTER ======== */
+
 .footer {
   background: #000;
   color: rgba(255,255,255,0.65);
@@ -211,17 +224,19 @@ body.index-page {
 }
 
 /* =========================================================
-   CABECERA DE IDENTIDAD MR. YEBRA - HOME
+   CABECERA MR. YEBRA - HOME
    ========================================================= */
 
 body.index-page {
-  padding-top: 120px;
+  padding-top: 0;
 }
 
 /* Cabecera principal */
+
 body.index-page .index-header {
   position: relative;
-  height: 120px;
+  width: 100%;
+  height: 90px;
   padding: 0 20px;
   display: flex;
   flex-direction: row;
@@ -231,22 +246,24 @@ body.index-page .index-header {
   box-sizing: border-box;
 }
 
-/* Emblema M/Y centrado */
+/* Emblema centrado */
+
 body.index-page .brand-emblem {
   position: absolute;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
   display: block;
-  width: 180px;
-  height: auto;
-  max-height: 116px;
+  width: 155px;
+  height: 86px;
+  max-height: 86px;
   object-fit: contain;
   margin: 0;
   z-index: 2;
 }
 
-/* Menú con espacio central reservado para el emblema */
+/* Menú con espacio central simétrico */
+
 body.index-page .main-menu {
   display: grid;
   grid-template-columns:
@@ -254,7 +271,7 @@ body.index-page .main-menu {
     max-content
     max-content
     max-content
-    190px
+    220px
     max-content
     max-content
     max-content
@@ -263,10 +280,11 @@ body.index-page .main-menu {
   align-items: center;
   width: 100%;
   margin: 0;
-  column-gap: 22px;
+  column-gap: 18px;
 }
 
-/* Posición individual de los enlaces */
+/* Posición de los enlaces */
+
 body.index-page .main-menu a:nth-child(1) {
   grid-column: 2;
 }
@@ -296,6 +314,7 @@ body.index-page .main-menu a:nth-child(7) {
 }
 
 /* Estilo de los enlaces */
+
 body.index-page .main-menu a {
   font-size: 12px;
   font-weight: 400;
@@ -303,7 +322,8 @@ body.index-page .main-menu a {
   white-space: nowrap;
 }
 
-/* Redes sociales alineadas con el menú */
+/* Redes sociales */
+
 body.index-page .social-icons {
   position: absolute;
   top: 50%;
@@ -313,18 +333,19 @@ body.index-page .social-icons {
 }
 
 /* Hero */
+
 body.index-page .hero {
-  height: calc(100vh - 120px);
+  height: calc(100vh - 90px);
 }
 
 /* =========================================================
-   MÓVIL VERTICAL
+   MOVIL VERTICAL
    ========================================================= */
 
 @media (max-width: 768px) {
 
   body.index-page {
-    padding-top: 120px;
+    padding-top: 0;
   }
 
   body.index-page .index-header {
@@ -334,13 +355,14 @@ body.index-page .hero {
 
   body.index-page .brand-emblem {
     width: 165px;
+    height: auto;
     max-height: none;
   }
 
   body.index-page .main-menu {
     display: none;
     position: absolute;
-    top: 120px;
+    top: 100%;
     right: 15px;
     width: auto;
     margin: 0;
@@ -370,10 +392,10 @@ body.index-page .hero {
   }
 
   body.index-page .social-icons {
-    top: 18px;
+    top: 50%;
     left: 15px;
     right: auto;
-    transform: none;
+    transform: translateY(-50%);
     gap: 9px;
   }
 
@@ -388,22 +410,19 @@ body.index-page .hero {
 }
 
 /* =========================================================
-   MÓVIL Y TABLET EN HORIZONTAL
+   MOVIL Y TABLET EN HORIZONTAL
    ========================================================= */
 
 @media (min-width: 769px) and (max-width: 932px) and (orientation: landscape) {
 
   body.index-page .index-header {
-    height: 100px;
-  }
-
-  body.index-page {
-    padding-top: 100px;
+    height: 80px;
   }
 
   body.index-page .brand-emblem {
-    width: 75px;
-    max-height: none;
+    width: 90px;
+    height: 76px;
+    max-height: 76px;
   }
 
   body.index-page .main-menu {
@@ -412,13 +431,13 @@ body.index-page .hero {
       max-content
       max-content
       max-content
-      100px
+      130px
       max-content
       max-content
       max-content
       max-content
       1fr;
-    column-gap: 12px;
+    column-gap: 10px;
   }
 
   body.index-page .main-menu a {
@@ -440,6 +459,6 @@ body.index-page .hero {
   }
 
   body.index-page .hero {
-    height: calc(100vh - 100px);
+    height: calc(100vh - 80px);
   }
 }
