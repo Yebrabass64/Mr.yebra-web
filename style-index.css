@@ -253,9 +253,9 @@ body.index-page .brand-emblem {
   top: 50%;
   transform: translate(-50%, -50%);
   display: block;
-  width: 175px;
-  height: 88px;
-  max-height: 88px;
+  width: 195px;
+  height: 90px;
+  max-height: 90px;
   object-fit: contain;
   margin: 0;
   z-index: 2;
