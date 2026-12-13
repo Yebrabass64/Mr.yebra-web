@@ -215,13 +215,13 @@ body.index-page {
    ========================================================= */
 
 body.index-page {
-  padding-top: 54px;
+  padding-top: 44px;
 }
 
 /* Cabecera principal */
 body.index-page .index-header {
   position: relative;
-  height: 54px;
+  height: 44px;
   padding: 0 20px;
   display: flex;
   flex-direction: row;
@@ -246,30 +246,13 @@ body.index-page .brand-emblem {
 
 /* Menú dividido en dos grupos simétricos */
 body.index-page .main-menu {
-  display: flex;
-  align-items: center;
+  display: grid;
+  grid-template-columns: repeat(3, max-content) 280px repeat(4, max-content);
   justify-content: center;
+  align-items: center;
+  column-gap: 25px;
   width: 100%;
-  gap: 0;
   margin: 0;
-}
-
-/* Separación general entre enlaces */
-body.index-page .main-menu a:nth-child(-n+3) {
-  margin-right: 25px;
-}
-
-body.index-page .main-menu a:nth-child(n+4) {
-  margin-left: 25px;
-}
-
-/* Separación central respecto al emblema */
-body.index-page .main-menu a:nth-child(3) {
-  margin-right: 145px;
-}
-
-body.index-page .main-menu a:nth-child(4) {
-  margin-left: 145px;
 }
 
 /* Estilo de los enlaces */
@@ -291,7 +274,7 @@ body.index-page .social-icons {
 
 /* Hero */
 body.index-page .hero {
-  height: calc(100vh - 54px);
+  height: calc(100vh - 44px);
 }
 
 /* =========================================================
@@ -321,16 +304,12 @@ body.index-page .hero {
     width: auto;
     margin: 0;
     padding: 15px;
+    grid-template-columns: none;
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
     background: #000;
     z-index: 5;
-  }
-
-  body.index-page .main-menu a:nth-child(-n+3),
-  body.index-page .main-menu a:nth-child(n+4) {
-    margin: 0;
   }
 
   body.index-page .main-menu.active {
@@ -374,29 +353,14 @@ body.index-page .hero {
   }
 
   body.index-page .main-menu {
-    display: flex;
-    gap: 0;
+    display: grid;
+    grid-template-columns: repeat(3, max-content) 150px repeat(4, max-content);
+    column-gap: 12px;
   }
 
   body.index-page .main-menu a {
     font-size: 10px;
     letter-spacing: 0;
-  }
-
-  body.index-page .main-menu a:nth-child(3) {
-    margin-right: 55px;
-  }
-
-  body.index-page .main-menu a:nth-child(4) {
-    margin-left: 55px;
-  }
-
-  body.index-page .main-menu a:nth-child(-n+3) {
-    margin-right: 12px;
-  }
-
-  body.index-page .main-menu a:nth-child(n+4) {
-    margin-left: 12px;
   }
 
   body.index-page .social-icons {
