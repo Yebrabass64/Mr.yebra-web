@@ -210,19 +210,18 @@ body.index-page {
   color: #ffffff;
 }
 
-
 /* =========================================================
    CABECERA DE IDENTIDAD MR. YEBRA - HOME
    ========================================================= */
 
 body.index-page {
-  padding-top: 64px;
+  padding-top: 54px;
 }
 
 /* Cabecera principal */
 body.index-page .index-header {
   position: relative;
-  height: 64px;
+  height: 54px;
   padding: 0 20px;
   display: flex;
   flex-direction: row;
@@ -245,15 +244,32 @@ body.index-page .brand-emblem {
   z-index: 2;
 }
 
-/* Menú simétrico a ambos lados del emblema */
+/* Menú dividido en dos grupos simétricos */
 body.index-page .main-menu {
-  display: grid;
-  grid-template-columns: repeat(3, max-content) 310px repeat(4, max-content);
-  justify-content: center;
+  display: flex;
   align-items: center;
-  column-gap: 25px;
+  justify-content: center;
   width: 100%;
+  gap: 0;
   margin: 0;
+}
+
+/* Separación general entre enlaces */
+body.index-page .main-menu a:nth-child(-n+3) {
+  margin-right: 25px;
+}
+
+body.index-page .main-menu a:nth-child(n+4) {
+  margin-left: 25px;
+}
+
+/* Separación central respecto al emblema */
+body.index-page .main-menu a:nth-child(3) {
+  margin-right: 145px;
+}
+
+body.index-page .main-menu a:nth-child(4) {
+  margin-left: 145px;
 }
 
 /* Estilo de los enlaces */
@@ -275,7 +291,7 @@ body.index-page .social-icons {
 
 /* Hero */
 body.index-page .hero {
-  height: calc(100vh - 64px);
+  height: calc(100vh - 54px);
 }
 
 /* =========================================================
@@ -305,12 +321,16 @@ body.index-page .hero {
     width: auto;
     margin: 0;
     padding: 15px;
-    grid-template-columns: none;
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
     background: #000;
     z-index: 5;
+  }
+
+  body.index-page .main-menu a:nth-child(-n+3),
+  body.index-page .main-menu a:nth-child(n+4) {
+    margin: 0;
   }
 
   body.index-page .main-menu.active {
@@ -355,13 +375,28 @@ body.index-page .hero {
 
   body.index-page .main-menu {
     display: flex;
-    grid-template-columns: repeat(3, max-content) 150px repeat(4, max-content);
-    column-gap: 12px;
+    gap: 0;
   }
 
   body.index-page .main-menu a {
     font-size: 10px;
     letter-spacing: 0;
+  }
+
+  body.index-page .main-menu a:nth-child(3) {
+    margin-right: 55px;
+  }
+
+  body.index-page .main-menu a:nth-child(4) {
+    margin-left: 55px;
+  }
+
+  body.index-page .main-menu a:nth-child(-n+3) {
+    margin-right: 12px;
+  }
+
+  body.index-page .main-menu a:nth-child(n+4) {
+    margin-left: 12px;
   }
 
   body.index-page .social-icons {
@@ -377,4 +412,3 @@ body.index-page .hero {
     height: 16px;
   }
 }
-
