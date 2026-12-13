@@ -215,13 +215,13 @@ body.index-page {
    ========================================================= */
 
 body.index-page {
-  padding-top: 100px;
+  padding-top: 76px;
 }
 
 /* Cabecera principal */
 body.index-page .index-header {
   position: relative;
-  height: 100px;
+  height: 76px;
   padding: 0 20px;
   display: flex;
   flex-direction: row;
@@ -238,7 +238,7 @@ body.index-page .brand-emblem {
   top: 50%;
   transform: translate(-50%, -50%);
   display: block;
-  width: 145px;
+  width: 190px;
   height: auto;
   margin: 0;
   z-index: 2;
@@ -256,11 +256,11 @@ body.index-page .main-menu {
 
 /* Espacio central para el emblema */
 body.index-page .main-menu a:nth-child(3) {
-  margin-right: 85px;
+  margin-right: 130px;
 }
 
 body.index-page .main-menu a:nth-child(4) {
-  margin-left: 85px;
+  margin-left: 130px;
 }
 
 /* Estilo de los enlaces */
@@ -274,14 +274,14 @@ body.index-page .main-menu a {
 /* Redes sociales */
 body.index-page .social-icons {
   position: absolute;
-  top: 18px;
+  top: 12px;
   right: 20px;
   z-index: 3;
 }
 
 /* Hero */
 body.index-page .hero {
-  height: calc(100vh - 100px);
+  height: calc(100vh - 76px);
 }
 
 /* =========================================================
