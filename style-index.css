@@ -285,7 +285,7 @@ body.index-page .main-menu {
   column-gap: 18px;
 }
 
-/* POSICION EXACTA DE CADA ENLACE */
+/* POSICION EXACTA Y SIMETRICA DE CADA ENLACE */
 
 body.index-page .main-menu a:nth-child(1) {
   grid-column: 2;
@@ -297,10 +297,12 @@ body.index-page .main-menu a:nth-child(2) {
 
 body.index-page .main-menu a:nth-child(3) {
   grid-column: 4;
+  justify-self: end;
 }
 
 body.index-page .main-menu a:nth-child(4) {
   grid-column: 6;
+  justify-self: start;
 }
 
 body.index-page .main-menu a:nth-child(5) {
