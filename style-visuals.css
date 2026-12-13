@@ -20,30 +20,22 @@ body.visuals-page {
   padding-top: 100px;
   box-sizing: border-box;
 
-  color: #222;
-  font-family: 'Merriweather', serif;
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 400;
   background: transparent;
 }
 
-/* Fondo a pantalla completa */
+/* Fondo negro a pantalla completa */
 body.visuals-page::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
-
-  background-image:
-    linear-gradient(
-      rgba(237,243,250,0.50),
-      rgba(219,231,242,0.50)
-    ),
-    url("omg/visuals.webp");
-
-  background-size: cover;
-  background-position: center top;
-  background-repeat: no-repeat;
+  background: #000;
 }
 
+/* ======== CONTENEDOR ======== */
 
 .visuals-container {
   max-width: 1400px;
@@ -51,15 +43,19 @@ body.visuals-page::before {
   padding: 40px 30px 100px;
 }
 
+/* ======== TÍTULO PRINCIPAL ======== */
+
 .visuals-title {
   font-family: 'Orbitron', sans-serif;
   text-align: center;
   font-size: 42px;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 2px;
   margin-bottom: 60px;
-  color: #222;
+  color: #fff;
 }
+
+/* ======== ELEMENTOS VISUALES ======== */
 
 .visual-item {
   display: flex;
@@ -73,6 +69,8 @@ body.visuals-page::before {
   flex-direction: row-reverse;
 }
 
+/* IMÁGENES */
+
 .visual-image img {
   width: 380px;
   height: auto;
@@ -80,24 +78,32 @@ body.visuals-page::before {
   box-shadow: 0 8px 25px rgba(0,0,0,0.15);
 }
 
+/* ======== TEXTOS ======== */
+
 .visual-text {
-    max-width: 400px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .visual-text h2 {
+  font-family: 'Orbitron', sans-serif;
   font-size: 36px;
+  font-weight: 400;
   margin-bottom: 10px;
-  color: #222;
+  color: #fff;
 }
 
 .visual-type {
+  font-family: 'Orbitron', sans-serif;
   font-size: 20px;
-  color: #666;
+  font-weight: 400;
+  color: #bbb;
   margin-bottom: 25px;
 }
+
+/* ======== BOTÓN ======== */
 
 .btn-visual {
   display: inline-block;
@@ -106,7 +112,8 @@ body.visuals-page::before {
   color: black;
   text-decoration: none;
   border-radius: 20px;
-  font-weight: 600;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 400;
   width: auto;
   align-self: flex-start;
 }
@@ -115,12 +122,18 @@ body.visuals-page::before {
   background: #e68900;
 }
 
+/* ======== TÍTULOS DE SECCIÓN ======== */
+
 .section-title {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 400;
   text-align: center;
   font-size: 34px;
-  margin:80px 0 50px;
-  color: #222;
+  margin: 80px 0 50px;
+  color: #fff;
 }
+
+/* ======== TABLET Y MÓVIL ======== */
 
 @media (max-width: 900px) {
 
@@ -139,10 +152,14 @@ body.visuals-page::before {
   .visual-text h2 {
     font-size: 30px;
   }
+
+  .btn-visual {
+    align-self: center;
+  }
 }
 
+/* ======== MÓVIL HORIZONTAL ======== */
 
-/* Ajuste específico para móvil horizontal */
 @media (max-width: 932px) and (orientation: landscape) {
 
   html,
@@ -155,7 +172,6 @@ body.visuals-page::before {
   body.visuals-page::before {
     position: fixed;
     inset: 0;
-    background-size: cover;
-    background-position: center center;
+    background: #000;
   }
 }
