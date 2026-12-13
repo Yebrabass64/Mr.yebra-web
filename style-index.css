@@ -294,11 +294,11 @@ body.index-page .main-menu a:nth-child(2) {
 }
 
 body.index-page .main-menu a:nth-child(3) {
-  grid-column: 4;
+  margin-right: 115px;
 }
 
 body.index-page .main-menu a:nth-child(4) {
-  grid-column: 6;
+  margin-left: 115px;
 }
 
 body.index-page .main-menu a:nth-child(5) {
