@@ -245,6 +245,7 @@ body.index-page {
 
 /* Cabecera principal */
 body.index-page .index-header {
+  position: relative;
   height: 100px;
   padding: 0 20px;
   display: flex;
