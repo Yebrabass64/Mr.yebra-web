@@ -224,6 +224,7 @@ body.index-page {
 }
 
 
+
 /* =========================================================
    CABECERA MR. YEBRA - HOME
    ========================================================= */
@@ -263,7 +264,7 @@ body.index-page .brand-emblem {
   z-index: 2;
 }
 
-/* MENU: ESPACIO CENTRAL FIJO Y SIMETRICO */
+/* MENU: DISTRIBUCION SIMETRICA */
 
 body.index-page .main-menu {
   display: grid;
@@ -272,7 +273,7 @@ body.index-page .main-menu {
     max-content
     max-content
     max-content
-    190px
+    260px
     max-content
     max-content
     max-content
@@ -282,7 +283,7 @@ body.index-page .main-menu {
   width: 100%;
   margin: 0;
   padding: 0;
-  column-gap: 18px;
+  column-gap: 16px;
 }
 
 /* ENLACES A LA IZQUIERDA */
@@ -436,7 +437,7 @@ body.index-page .hero {
       max-content
       max-content
       max-content
-      150px
+      170px
       max-content
       max-content
       max-content
