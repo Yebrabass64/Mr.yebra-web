@@ -20,7 +20,7 @@ body.contacto-page {
   box-sizing: border-box;
 
   background: transparent;
-  font-family: 'Merriweather', Georgia, serif;
+  font-family: 'Orbitron', sans-serif;
   color: #fff;
 }
 
@@ -40,8 +40,6 @@ body.contacto-page::before {
   padding-bottom: 40px;
 }
 
-/* Dos columnas: foto izquierda, formulario derecha */
-
 .contacto-layout {
   max-width: 1200px;
   margin: 0 auto;
@@ -52,16 +50,40 @@ body.contacto-page::before {
   padding: 0 24px;
 }
 
-/* FOTO */
+/* ======== FOTOGRAFÍA INTEGRADA ======== */
+
+.contacto-foto {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+}
 
 .contacto-foto img {
   width: 100%;
   height: auto;
   display: block;
-  border-radius: 14px;
+
+  border-radius: 0;
+
+  filter: grayscale(100%) brightness(0.75) contrast(1.08);
+
+  -webkit-mask-image: radial-gradient(
+    ellipse at center,
+    #000 48%,
+    rgba(0,0,0,0.85) 65%,
+    transparent 100%
+  );
+
+  mask-image: radial-gradient(
+    ellipse at center,
+    #000 48%,
+    rgba(0,0,0,0.85) 65%,
+    transparent 100%
+  );
 }
 
-/* FORMULARIO SIN PANEL GRIS */
+/* ======== FORMULARIO SIN PANEL ======== */
 
 .contacto-form {
   background: transparent;
@@ -69,7 +91,7 @@ body.contacto-page::before {
   border-radius: 0;
 }
 
-/* TÍTULO DEL FORMULARIO */
+/* TÍTULO */
 
 .contacto-form h1 {
   font-family: 'Orbitron', sans-serif;
@@ -78,7 +100,7 @@ body.contacto-page::before {
   line-height: 1.1;
   margin-bottom: 24px;
   color: #fff;
-  font-weight: 700;
+  font-weight: 400;
   text-shadow: none;
 }
 
@@ -86,8 +108,9 @@ body.contacto-page::before {
 
 .contacto-form label {
   display: block;
-  font-weight: 600;
-  font-size: 16px;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
   margin: 16px 0 8px;
   color: #fff;
   text-shadow: none;
@@ -97,10 +120,12 @@ body.contacto-page::before {
 
 .req {
   font-weight: 400;
-  font-size: 14px;
-  color: #bbb;
+  font-size: 13px;
+  color: #aaa;
   text-shadow: none;
 }
+
+/* SUSCRIPCIÓN */
 
 .check-row {
   display: flex;
@@ -110,27 +135,30 @@ body.contacto-page::before {
 }
 
 .check-row .inline {
+  display: inline;
   margin: 0;
-  font-weight: 800;
-  font-size: 18px;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
   color: #fff;
   text-shadow: none;
 }
 
-/* INPUTS Y TEXTAREA */
+/* ======== CAMPOS ======== */
 
 .contacto-form input[type="text"],
 .contacto-form input[type="email"],
 .contacto-form textarea {
   width: 100%;
-  border: none;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
   background: #f3f4f5;
   padding: 16px 18px;
   border-radius: 18px;
-  font-size: 18px;
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 16px;
   outline: none;
-  color: #000000;
-  border: 1px solid #ccc;
+  color: #000;
   transition: all 0.3s ease;
 }
 
@@ -138,21 +166,29 @@ body.contacto-page::before {
 
 .contacto-form input:focus,
 .contacto-form textarea:focus {
-  background-color: #ffffff;
+  background-color: #fff;
   color: #222;
   border-color: #ff9800;
   outline: none;
 }
 
-/* BOTÓN */
+/* CASILLA DE SUSCRIPCIÓN */
+
+.contacto-form input[type="checkbox"] {
+  flex-shrink: 0;
+  accent-color: #ff9800;
+}
+
+/* ======== BOTÓN ======== */
 
 .btn-send {
   margin-top: 18px;
   border: none;
   padding: 16px 30px;
   border-radius: 26px;
-  font-weight: 900;
-  font-size: 18px;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
   cursor: pointer;
   background: #ff9800;
   color: #000;
@@ -163,9 +199,10 @@ body.contacto-page::before {
   background: #e68900;
 }
 
-/* RESPONSIVE */
+/* ======== RESPONSIVE ======== */
 
 @media (max-width: 900px) {
+
   .contacto-layout {
     grid-template-columns: 1fr;
   }
@@ -173,9 +210,13 @@ body.contacto-page::before {
   .contacto-foto {
     order: -1;
   }
+
+  .contacto-foto img {
+    max-width: 600px;
+  }
 }
 
-/* AJUSTE PARA MÓVIL HORIZONTAL */
+/* ======== MÓVIL HORIZONTAL ======== */
 
 @media (max-width: 932px) and (orientation: landscape) {
 
