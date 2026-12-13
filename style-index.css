@@ -22,17 +22,12 @@ body.index-page {
 /* CUADRO TRANSLUCIDO */
 .hero-content {
   position: relative;
-
   background: rgba(255, 255, 255, 0.06);
-
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
-
   border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 18px;
-
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
-
   padding: 18px 28px 20px;
   text-align: center;
 }
@@ -64,16 +59,12 @@ body.index-page {
   font-size: min(38px, 9vw);
   font-weight: 600;
   color: #ffffff;
-
-  text-shadow:
-    2px 2px 5px rgba(0,0,0,0.65);
-
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.65);
   margin: 8px 0 6px;
   white-space: normal;
   display: block;
   max-width: 100%;
   line-height: 1;
-
   position: relative;
   top: 0;
 }
@@ -127,7 +118,6 @@ body.index-page {
 
 /* AJUSTES EN MOVILES */
 @media (max-width: 480px) {
-
   .hero-content {
     padding: 14px 16px 16px;
   }
@@ -148,7 +138,6 @@ body.index-page {
 
 /* MOVILES PEQUENOS */
 @media (max-width: 360px) {
-
   .hero-content {
     padding: 12px 14px;
   }
@@ -159,7 +148,6 @@ body.index-page {
 }
 
 /* ======== ALTAVOZ PREVIEW ======== */
-
 .hero-wrapper {
   display: flex;
   align-items: center;
@@ -170,24 +158,17 @@ body.index-page {
   position: absolute;
   right: 10px;
   bottom: 10px;
-
   width: 42px;
   height: 42px;
-
   border: 1px solid rgba(255,255,255,0.12);
   border-radius: 50%;
-
   background: rgba(255,255,255,0.04);
-
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-
   color: white;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   cursor: pointer;
   transition: all 0.25s ease;
 }
@@ -198,7 +179,6 @@ body.index-page {
 }
 
 @media (max-width: 768px) {
-
   .hero-wrapper {
     gap: 12px;
   }
@@ -211,16 +191,12 @@ body.index-page {
 }
 
 /* ======== FOOTER ======== */
-
 .footer {
   background: #000;
   color: rgba(255,255,255,0.65);
-
   font-family: 'Orbitron', sans-serif;
-
   text-align: center;
   padding: 18px 15px;
-
   font-size: 10px;
   line-height: 1.7;
 }
@@ -233,7 +209,6 @@ body.index-page {
 .footer a:hover {
   color: #ffffff;
 }
-
 
 /* =========================================================
    CABECERA DE IDENTIDAD MR. YEBRA - HOME
@@ -263,7 +238,7 @@ body.index-page .brand-emblem {
   top: 50%;
   transform: translate(-50%, -50%);
   display: block;
-  width: 105px;
+  width: 145px;
   height: auto;
   margin: 0;
   z-index: 2;
@@ -281,11 +256,11 @@ body.index-page .main-menu {
 
 /* Espacio central para el emblema */
 body.index-page .main-menu a:nth-child(3) {
-  margin-right: 55px;
+  margin-right: 85px;
 }
 
 body.index-page .main-menu a:nth-child(4) {
-  margin-left: 55px;
+  margin-left: 85px;
 }
 
 /* Estilo de los enlaces */
@@ -397,11 +372,11 @@ body.index-page .hero {
   }
 
   body.index-page .main-menu a:nth-child(3) {
-    margin-right: 38px;
+    margin-right: 55px;
   }
 
   body.index-page .main-menu a:nth-child(4) {
-    margin-left: 38px;
+    margin-left: 55px;
   }
 
   body.index-page .social-icons {
@@ -415,6 +390,3 @@ body.index-page .hero {
     height: 16px;
   }
 }
-
-
-
