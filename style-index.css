@@ -268,7 +268,7 @@ body.index-page .main-menu {
   align-items: center;
   flex-wrap: nowrap;
   width: 100%;
-  margin: -15px 0 0;
+  margin: 10px 0 0;
   padding: 0;
   gap: 30px;
 }
@@ -295,7 +295,7 @@ body.index-page .social-icons {
 /* HERO */
 
 body.index-page .hero {
-  height: calc(100vh - 140px);
+  height: calc(100vh - 152px);
 }
 
 /* =========================================================
