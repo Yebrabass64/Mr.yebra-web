@@ -13,13 +13,11 @@ html {
 body.musica-page {
   position: relative;
   isolation: isolate;
-
   width: 100%;
   min-height: 100vh;
   margin: 0;
-  padding-top: 100px;
+  padding-top: 0;
   box-sizing: border-box;
-
   color: #fff;
   font-family: 'Orbitron', sans-serif;
   font-weight: 400;
@@ -35,11 +33,107 @@ body.musica-page::before {
   background: #000;
 }
 
+/* =========================================================
+   CABECERA MR. YEBRA - MUSIC
+   ========================================================= */
+
+body.musica-page .musica-header {
+  position: relative !important;
+  top: auto;
+  left: auto;
+  width: 100%;
+  height: 140px !important;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: #000;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+/* Emblema central */
+body.musica-page .musica-header .brand-emblem {
+  display: block;
+  position: static;
+  width: 220px !important;
+  min-width: 220px;
+  max-width: 220px !important;
+  height: 100px !important;
+  max-height: 100px;
+  object-fit: cover;
+  object-position: center 48%;
+  margin: 8px 0 0;
+  padding: 0;
+  flex: 0 0 100px;
+  transform: none;
+  z-index: 2;
+}
+
+/* Menú centrado debajo del emblema */
+body.musica-page .musica-header .main-menu {
+  position: static;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  margin: 15px 0 0;
+  padding: 0;
+  gap: 30px;
+  background: transparent;
+  border-radius: 0;
+  z-index: 2;
+}
+
+body.musica-page .musica-header .main-menu a {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+body.musica-page .musica-header .main-menu a.active {
+  color: orange;
+}
+
+/* Redes sociales */
+body.musica-page .musica-header .social-icons {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  left: auto;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  z-index: 3;
+}
+
+body.musica-page .musica-header .social-icons img {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+  display: block;
+}
+
+/* Menú hamburguesa oculto en escritorio */
+body.musica-page .musica-header .menu-toggle {
+  display: none;
+}
+
 /* ======== CONTENEDOR GENERAL ======== */
 
 .musica-container {
-  padding: 100px 20px 40px;
+  padding: 40px 20px 40px;
   text-align: center;
+  box-sizing: border-box;
 }
 
 /* ======== TÍTULO PRINCIPAL ======== */
@@ -49,7 +143,7 @@ body.musica-page::before {
   font-size: 42px;
   font-weight: 400;
   text-align: center;
-  margin-bottom: 50px;
+  margin: 0 0 50px;
   color: #ffffff;
   text-shadow: 0 3px 15px rgba(0,0,0,0.45);
   letter-spacing: 2px;
@@ -69,17 +163,12 @@ body.musica-page::before {
 
 .sencillo {
   background: rgba(255, 255, 255, 0.12);
-
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-
   padding: 15px;
-
   border-radius: 16px;
   border: 1px solid rgba(255,255,255,0.20);
-
   box-shadow: 0 8px 20px rgba(0,0,0,0.18);
-
   text-align: center;
 }
 
@@ -121,7 +210,145 @@ body.musica-page::before {
   background: #e68900;
 }
 
-/* ======== AJUSTE PARA MÓVIL HORIZONTAL ======== */
+/* =========================================================
+   MÓVIL VERTICAL
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  body.musica-page .musica-header {
+    height: 120px !important;
+    justify-content: center;
+  }
+
+  body.musica-page .musica-header .brand-emblem {
+    width: 190px !important;
+    min-width: 190px;
+    max-width: 190px !important;
+    height: 110px !important;
+    max-height: 110px;
+    object-position: center 43%;
+    margin: 0;
+    flex-basis: 110px;
+  }
+
+  body.musica-page .musica-header .main-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 15px;
+    left: auto;
+    width: auto;
+    margin: 0;
+    padding: 15px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    background: #000;
+    z-index: 5;
+  }
+
+  body.musica-page .musica-header .main-menu.active {
+    display: flex;
+  }
+
+  body.musica-page .musica-header .main-menu a {
+    font-size: 12px;
+  }
+
+  body.musica-page .musica-header .menu-toggle {
+    display: flex;
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+    z-index: 6;
+  }
+
+  body.musica-page .musica-header .menu-toggle div {
+    width: 25px;
+    height: 3px;
+    background: white;
+  }
+
+  body.musica-page .musica-header .social-icons {
+    top: 50%;
+    left: 15px;
+    right: auto;
+    transform: translateY(-50%);
+    gap: 9px;
+  }
+
+  body.musica-page .musica-header .social-icons img {
+    width: 17px;
+    height: 17px;
+  }
+
+  .musica-container {
+    padding: 40px 15px;
+  }
+
+  .discografia-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+
+  .grid-sencillos {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+/* =========================================================
+   MÓVIL Y TABLET EN HORIZONTAL
+   ========================================================= */
+
+@media (min-width: 769px) and (max-width: 932px) and (orientation: landscape) {
+
+  body.musica-page .musica-header {
+    height: 110px !important;
+  }
+
+  body.musica-page .musica-header .brand-emblem {
+    width: 135px !important;
+    min-width: 135px;
+    max-width: 135px !important;
+    height: 75px !important;
+    max-height: 75px;
+    object-position: center 43%;
+    margin: 0;
+    flex-basis: 75px;
+  }
+
+  body.musica-page .musica-header .main-menu {
+    gap: 16px;
+    margin-top: -2px;
+  }
+
+  body.musica-page .musica-header .main-menu a {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  body.musica-page .musica-header .social-icons {
+    top: 50%;
+    right: 12px;
+    left: auto;
+    transform: translateY(-50%);
+    gap: 6px;
+  }
+
+  body.musica-page .musica-header .social-icons img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+/* =========================================================
+   MÓVIL HORIZONTAL: EVITAR DESBORDAMIENTO
+   ========================================================= */
 
 @media (max-width: 932px) and (orientation: landscape) {
 
@@ -136,179 +363,5 @@ body.musica-page::before {
     position: fixed;
     inset: 0;
     background: #000;
-  }
-}
-
-/* =========================================================
-   CABECERA MR. YEBRA - MUSIC
-   ========================================================= */
-
-body.musica-page {
-  padding-top: 0;
-}
-
-/* FRANJA NEGRA */
-
-body.musica-page .musica-header {
-  position: relative;
-  width: 100%;
-  height: 140px;
-  padding: 0 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  background: #000;
-  box-sizing: border-box;
-  overflow: visible;
-}
-
-/* EMBLEMA CENTRAL */
-
-body.musica-page .brand-emblem {
-  display: block;
-  width: 220px;
-  height: 100px;
-  object-fit: cover;
-  object-position: center 48%;
-  margin: 8px 0 0;
-  flex-shrink: 0;
-}
-
-/* MENU CENTRADO DEBAJO DEL EMBLEMA */
-
-body.musica-page .main-menu {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: nowrap;
-  width: 100%;
-  margin: 15px 0 0;
-  padding: 0;
-  gap: 30px;
-}
-
-body.musica-page .main-menu a {
-  font-size: 12px;
-  font-weight: 400;
-  letter-spacing: 1px;
-  white-space: nowrap;
-}
-
-/* REDES SOCIALES */
-
-body.musica-page .social-icons {
-  position: absolute;
-  top: 50%;
-  right: 20px;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-  z-index: 3;
-}
-
-/* ESPACIO DEL CONTENIDO */
-
-body.musica-page .musica-container {
-  padding-top: 40px;
-}
-
-/* =========================================================
-   MOVIL VERTICAL
-   ========================================================= */
-
-@media (max-width: 768px) {
-
-  body.musica-page .musica-header {
-    height: 120px;
-    justify-content: center;
-  }
-
-  body.musica-page .brand-emblem {
-    width: 190px;
-    height: 110px;
-    object-fit: cover;
-    object-position: center 43%;
-  }
-
-  body.musica-page .main-menu {
-    display: none;
-    position: absolute;
-    top: 100%;
-    right: 15px;
-    width: auto;
-    margin: 0;
-    padding: 15px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
-    background: #000;
-    z-index: 5;
-  }
-
-  body.musica-page .main-menu.active {
-    display: flex;
-  }
-
-  body.musica-page .menu-toggle {
-    display: flex;
-    position: absolute;
-    top: 18px;
-    right: 18px;
-    z-index: 6;
-  }
-
-  body.musica-page .social-icons {
-    top: 50%;
-    left: 15px;
-    right: auto;
-    transform: translateY(-50%);
-    gap: 9px;
-  }
-
-  body.musica-page .social-icons img {
-    width: 17px;
-    height: 17px;
-  }
-}
-
-/* =========================================================
-   MOVIL Y TABLET EN HORIZONTAL
-   ========================================================= */
-
-@media (min-width: 769px) and (max-width: 932px) and (orientation: landscape) {
-
-  body.musica-page .musica-header {
-    height: 110px;
-  }
-
-  body.musica-page .brand-emblem {
-    width: 135px;
-    height: 75px;
-    object-fit: cover;
-    object-position: center 43%;
-  }
-
-  body.musica-page .main-menu {
-    gap: 16px;
-    margin-top: -2px;
-  }
-
-  body.musica-page .main-menu a {
-    font-size: 10px;
-    letter-spacing: 0;
-  }
-
-  body.musica-page .social-icons {
-    top: 50%;
-    right: 12px;
-    left: auto;
-    transform: translateY(-50%);
-    gap: 6px;
-  }
-
-  body.musica-page .social-icons img {
-    width: 16px;
-    height: 16px;
   }
 }

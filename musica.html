@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -34,83 +35,86 @@
   </noscript>
   <!-- End Meta Pixel Code -->
 
-  <!-- CSS común -->
+  <!-- CSS -->
   <link rel="stylesheet" href="style-common.css">
-  <!-- CSS exclusivo música -->
   <link rel="stylesheet" href="style-musica.css">
 
   <!-- Fuentes -->
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@400;600&family=Merriweather&display=swap" rel="stylesheet">
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap"></noscript>
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap">
+  </noscript>
 </head>
 
 <body class="musica-page">
 
-  <!-- Barra superior -->
-<!-- Header -->
-<header class="top-bar musica-header">
+  <!-- CABECERA MR. YEBRA -->
+  <header class="top-bar musica-header">
 
-  <img
-    src="omg/emblema-mryebra.webp"
-    alt="Mr. Yebra"
-    class="brand-emblem"
-  />
+    <img
+      src="omg/emblema-mryebra.webp"
+      alt="Mr. Yebra"
+      class="brand-emblem"
+    />
 
-  <nav class="main-menu">
-    <a href="index.html">Home</a>
-    <a href="biografia.html">Biography</a>
-    <a href="musica.html" class="active">Music</a>
-    <a href="playlist.html">Playlist</a>
-    <a href="visuals.html">Visuals</a>
-    <a href="https://www.youtube.com/@user-Mr._Yebra/featured" target="_blank" rel="noopener noreferrer">Videos</a>
-    <a href="contacto.html">Contact</a>
-  </nav>
+    <nav class="main-menu">
+      <a href="index.html">Home</a>
+      <a href="biografia.html">Biography</a>
+      <a href="musica.html" class="active">Music</a>
+      <a href="playlist.html">Playlist</a>
+      <a href="visuals.html">Visuals</a>
+      <a href="https://www.youtube.com/@user-Mr._Yebra/featured" target="_blank" rel="noopener noreferrer">Videos</a>
+      <a href="contacto.html">Contact</a>
+    </nav>
 
-  <div class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" role="button">
-    <div></div>
-    <div></div>
-    <div></div>
-  </div>
+    <!-- Menú hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" role="button">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
 
-  <div class="social-icons">
-    <a href="https://www.instagram.com/mr.yebra_/?hl=es" target="_blank" rel="noopener">
-      <img src="omg/instagram.webp" alt="Instagram">
-    </a>
-    <a href="https://www.facebook.com/mr.yebra" target="_blank" rel="noopener">
-      <img src="omg/facebook.webp" alt="Facebook">
-    </a>
-    <a href="https://www.tiktok.com/@mr.yebra" target="_blank" rel="noopener">
-      <img src="omg/tiktok.webp" alt="TikTok">
-    </a>
-    <a href="https://x.com/MrYebra78474" target="_blank" rel="noopener">
-      <img src="omg/X.webp" alt="X">
-    </a>
-  </div>
+    <!-- Redes sociales -->
+    <div class="social-icons">
+      <a href="https://www.instagram.com/mr.yebra_/?hl=es" target="_blank" rel="noopener">
+        <img src="omg/instagram.webp" alt="Instagram">
+      </a>
+      <a href="https://www.facebook.com/mr.yebra" target="_blank" rel="noopener">
+        <img src="omg/facebook.webp" alt="Facebook">
+      </a>
+      <a href="https://www.tiktok.com/@mr.yebra" target="_blank" rel="noopener">
+        <img src="omg/tiktok.webp" alt="TikTok">
+      </a>
+      <a href="https://x.com/MrYebra78474" target="_blank" rel="noopener">
+        <img src="omg/X.webp" alt="X">
+      </a>
+    </div>
 
-</header>
+  </header>
 
-  <!-- Contenido -->
+  <!-- CONTENIDO -->
   <main class="musica-container">
+
     <h1 class="discografia-title">Singles</h1>
 
     <div class="grid-sencillos">
 
-  <!-- SENCILLO 10: Defiant Rhapsody oculto temporalmente -->
-    
+      <!-- SENCILLO 10: Defiant Rhapsody oculto temporalmente -->
+
       <!-- SENCILLO 9: Mirage in the Sky -->
-<div class="sencillo">
-  <img src="omg/sencillo9.webp" alt="Mirage in the Sky">
-  <h2>Mirage in the Sky</h2>
-  <a
-    href="go/spotify.html"
-    target="_blank"
-    class="btn-listen"
-    data-platform="Spotify"
-    data-song="Mirage in the Sky"
-    rel="noopener noreferrer"
-  >Listen</a>
-</div>
+      <div class="sencillo">
+        <img src="omg/sencillo9.webp" alt="Mirage in the Sky">
+        <h2>Mirage in the Sky</h2>
+        <a
+          href="go/spotify.html"
+          target="_blank"
+          class="btn-listen"
+          data-platform="Spotify"
+          data-song="Mirage in the Sky"
+          rel="noopener noreferrer"
+        >Listen</a>
+      </div>
 
       <!-- SENCILLO 8: A Journey Beyond -->
       <div class="sencillo">
@@ -227,10 +231,11 @@
     </div>
   </main>
 
-  <!-- Scripts -->
+  <!-- SCRIPTS -->
   <script>
     const menuToggle = document.getElementById('menu-toggle');
     const mainMenu = document.querySelector('.main-menu');
+
     if (menuToggle && mainMenu) {
       menuToggle.addEventListener('click', () => {
         mainMenu.classList.toggle('active');
