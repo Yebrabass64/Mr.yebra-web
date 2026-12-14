@@ -13,13 +13,11 @@ html {
 body.playlist-page {
   position: relative;
   isolation: isolate;
-
   width: 100%;
   min-height: 100vh;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-
   background: transparent;
   font-family: 'Poppins', sans-serif;
   overflow-x: hidden;
@@ -31,7 +29,6 @@ body.playlist-page::before {
   position: fixed;
   inset: 0;
   z-index: -1;
-
   background: linear-gradient(
     180deg,
     #8a1c28 0%,
@@ -40,334 +37,295 @@ body.playlist-page::before {
   );
 }
 
-
-
-/* ---------- Fondo azul con diagonal ---------- */
-
-.playlist-page::after {
-
+/* Fondo inferior con diagonal */
+body.playlist-page::after {
   content: "";
-
   position: fixed;
-
   left: 0;
-
   bottom: 0;
-
   width: 100%;
-
   height: 80px;
-
   background: #f5f5f5;
-
   clip-path: polygon(
     0 65%,
     100% 100%,
     100% 100%,
     0 100%
   );
-
   z-index: 0;
-
   pointer-events: none;
-
 }
 
+/* =========================================================
+   CABECERA MR. YEBRA - PLAYLIST
+   ========================================================= */
 
-/* ---------- Contenedor principal ---------- */
+body.playlist-page .playlist-header-bar {
+  position: relative !important;
+  top: auto;
+  left: auto;
+  width: 100%;
+  height: 140px !important;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: #000;
+  box-sizing: border-box;
+  overflow: visible;
+  z-index: 10;
+}
+
+/* Emblema central */
+body.playlist-page .playlist-header-bar .brand-emblem {
+  display: block;
+  position: static;
+  width: 220px !important;
+  min-width: 220px;
+  max-width: 220px !important;
+  height: 100px !important;
+  max-height: 100px;
+  object-fit: cover;
+  object-position: center 48%;
+  margin: 8px 0 0;
+  padding: 0;
+  flex: 0 0 100px;
+  transform: none;
+  z-index: 2;
+}
+
+/* Menú centrado debajo del emblema */
+body.playlist-page .playlist-header-bar .main-menu {
+  position: static;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  margin: 15px 0 0;
+  padding: 0;
+  gap: 30px;
+  background: transparent;
+  border-radius: 0;
+  z-index: 2;
+}
+
+body.playlist-page .playlist-header-bar .main-menu a {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+body.playlist-page .playlist-header-bar .main-menu a.active {
+  color: orange;
+}
+
+/* Redes sociales */
+body.playlist-page .playlist-header-bar .social-icons {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  left: auto;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  z-index: 3;
+}
+
+body.playlist-page .playlist-header-bar .social-icons img {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+  display: block;
+}
+
+/* Menú hamburguesa oculto en escritorio */
+body.playlist-page .playlist-header-bar .menu-toggle {
+  display: none;
+}
+
+/* =========================================================
+   CONTENEDOR PRINCIPAL
+   ========================================================= */
 
 .playlist-main {
-
   min-height: 100vh;
-
-  padding-top: 60px;
-
+  padding-top: 0;
   display: flex;
-
   justify-content: center;
-
   align-items: flex-start;
-
   position: relative;
-
   z-index: 1;
-
   box-sizing: border-box;
-
 }
 
-
-/* ---------- Reproductor ---------- */
+/* =========================================================
+   REPRODUCTOR
+   ========================================================= */
 
 .playlist-card {
-
   width: min(1150px, 88vw);
-
   margin-top: 12vh;
-
   margin-bottom: 60px;
-
   background: #a92e21;
-
   border-radius: 16px;
-
   overflow: hidden;
-
   box-shadow: 0 20px 45px rgba(0,0,0,0.28);
-
 }
 
-
-/* ---------- Cabecera ---------- */
-
+/* Cabecera visual de la playlist */
 .playlist-header {
-   
   position: relative;
-   
   display: flex;
-
   align-items: center;
-
   gap: 30px;
-
   padding: 28px;
-
   background: linear-gradient(
     135deg,
     #b73525,
     #8d2018
   );
-
 }
 
-
-/* ---------- Imagen ---------- */
-
+/* Imagen */
 .playlist-cover {
-
   width: 190px;
-
   height: 190px;
-
   flex-shrink: 0;
-
   overflow: hidden;
-
   border-radius: 8px;
-
   box-shadow: 0 10px 25px rgba(0,0,0,0.30);
-
 }
-
 
 .playlist-cover img {
-
   width: 100%;
-
   height: 100%;
-
   object-fit: cover;
-
   display: block;
-
 }
 
-
-/* ---------- Información ---------- */
-
+/* Información */
 .playlist-info {
-
   display: flex;
-
   flex-direction: column;
-
   align-items: flex-start;
-
 }
-
 
 .playlist-title {
-
   color: white;
-
   font-size: clamp(22px, 2vw, 34px);
-
   font-weight: 400;
-
   line-height: 1.05;
-
   text-decoration: none;
-
   margin-bottom: 10px;
-
 }
-
 
 .playlist-title:hover {
-
   text-decoration: underline;
-
 }
-
 
 .playlist-artist {
-
   color: white;
-
   font-size: 17px;
-
   font-weight: 600;
-
   text-decoration: none;
-
   margin-bottom: 18px;
-
 }
-
 
 .playlist-artist:hover {
-
   text-decoration: underline;
-
 }
 
-
-/* ---------- Spotify ---------- */
-
+/* Spotify */
 .spotify-link {
-
   display: inline-flex;
-
   align-items: center;
-
   justify-content: center;
   margin-top: 10px;
-   
   padding: 10px 18px;
-
   background: white;
-
   color: #111;
-
   border-radius: 30px;
-
   font-size: 14px;
-
   font-weight: 600;
-
   text-decoration: none;
-
   transition: transform 0.2s ease;
-
 }
-
 
 .spotify-link:hover {
-
   transform: scale(1.04);
-
 }
 
-/* ---------- Spotify Directo ---------- */
-
+/* Spotify directo */
 .playlist-header {
-    position: relative;
+  position: relative;
 }
 
 .spotify-direct-link {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-
-    width: 36px;
-    height: 36px;
-
-    padding: 0;
-
-    background-color: white;
-    background-image: url("https://open.spotify.com/favicon.ico");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: 20px 20px;
-
-    border-radius: 50%;
-
-    font-size: 0;
-    text-decoration: none;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background-color: white;
+  background-image: url("https://open.spotify.com/favicon.ico");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 20px 20px;
+  border-radius: 50%;
+  font-size: 0;
+  text-decoration: none;
 }
 
-/* ---------- Spotify Embed ---------- */
-
+/* Spotify Embed */
 .spotify-player {
-   
-    font-family: Arial, sans-serif;
-    font-weight: 300;
-   
+  font-family: Arial, sans-serif;
+  font-weight: 300;
   width: 100%;
-
   background: linear-gradient(
     180deg,
     #8a2b30 0%,
     #6f2029 100%
-);
-
+  );
 }
-
 
 .spotify-player iframe {
-
   display: block;
-
   width: 100%;
-
   border: 0;
-
   border-radius: 0;
-
 }
 
-
-/* ---------- MORE MUSIC ---------- */
-
+/* More Music */
 .more-music {
-
   display: block;
-
   width: fit-content;
-
   margin: 28px auto 34px auto;
-
   padding: 13px 28px;
-
   border: 2px solid white;
-
   border-radius: 2px;
-
   color: white;
-
   font-family: 'Orbitron', sans-serif;
-
   font-size: 14px;
-
   font-weight: 700;
-
   letter-spacing: 1px;
-
   text-decoration: none;
-
   transition: all 0.25s ease;
-
 }
-
 
 .more-music:hover {
-
   background: white;
-
   color: #a92e21;
-
 }
-
 
 /* =========================================================
    TABLET
@@ -375,63 +333,107 @@ body.playlist-page::before {
 
 @media (max-width: 768px) {
 
+  body.playlist-page .playlist-header-bar {
+    height: 120px !important;
+    justify-content: center;
+  }
+
+  body.playlist-page .playlist-header-bar .brand-emblem {
+    width: 190px !important;
+    min-width: 190px;
+    max-width: 190px !important;
+    height: 110px !important;
+    max-height: 110px;
+    object-position: center 43%;
+    margin: 0;
+    flex-basis: 110px;
+  }
+
+  body.playlist-page .playlist-header-bar .main-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 15px;
+    left: auto;
+    width: auto;
+    margin: 0;
+    padding: 15px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    background: #000;
+    z-index: 5;
+  }
+
+  body.playlist-page .playlist-header-bar .main-menu.active {
+    display: flex;
+  }
+
+  body.playlist-page .playlist-header-bar .main-menu a {
+    font-size: 12px;
+  }
+
+  body.playlist-page .playlist-header-bar .menu-toggle {
+    display: flex;
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+    z-index: 6;
+  }
+
+  body.playlist-page .playlist-header-bar .menu-toggle div {
+    width: 25px;
+    height: 3px;
+    background: white;
+  }
+
+  body.playlist-page .playlist-header-bar .social-icons {
+    top: 50%;
+    left: 15px;
+    right: auto;
+    transform: translateY(-50%);
+    gap: 9px;
+  }
+
+  body.playlist-page .playlist-header-bar .social-icons img {
+    width: 17px;
+    height: 17px;
+  }
 
   .playlist-main {
-
-    padding-top: 60px;
-
+    padding-top: 0;
   }
-
 
   .playlist-card {
-
     width: 92vw;
-
     margin-top: 5vh;
-
   }
-
 
   .playlist-header {
-
     padding: 22px;
-
     gap: 20px;
-
   }
-
 
   .playlist-cover {
-
     width: 145px;
-
     height: 145px;
-
   }
-
 
   .playlist-title {
-
     font-size: 28px;
-
   }
-
 
   .playlist-artist {
-
     font-size: 15px;
-
   }
-
 
   .spotify-player iframe {
-
     height: 520px;
-
   }
-
 }
-
 
 /* =========================================================
    MÓVIL
@@ -439,98 +441,56 @@ body.playlist-page::before {
 
 @media (max-width: 520px) {
 
-
   .playlist-main {
-
-    padding-top: 60px;
-
+    padding-top: 0;
   }
-
 
   .playlist-card {
-
     width: 94vw;
-
     margin-top: 4vh;
-
     border-radius: 12px;
-
   }
-
 
   .playlist-header {
-
     flex-direction: column;
-
     align-items: center;
-
     text-align: center;
-
     padding: 25px 20px 22px;
-
   }
-
 
   .playlist-cover {
-
     width: 155px;
-
     height: 155px;
-
   }
-
 
   .playlist-info {
-
     align-items: center;
-
   }
-
 
   .playlist-title {
-
     font-size: 27px;
-
     line-height: 1.1;
-
   }
-
 
   .playlist-artist {
-
     font-size: 15px;
-
   }
-
 
   .spotify-link {
-
     font-size: 13px;
-
   }
-
 
   .spotify-player iframe {
-
     height: 520px;
-
   }
-
 
   .more-music {
-
     margin-top: 24px;
-
     margin-bottom: 28px;
-
     font-size: 12px;
-
     padding: 12px 22px;
-
   }
-
 }
-
 
 /* =========================================================
    MÓVIL MUY PEQUEÑO
@@ -538,112 +498,143 @@ body.playlist-page::before {
 
 @media (max-width: 380px) {
 
-
   .playlist-cover {
-
     width: 135px;
-
     height: 135px;
-
   }
-
 
   .playlist-title {
-
     font-size: 24px;
-
   }
-
 
   .playlist-player iframe {
-
     height: 500px;
-
   }
-
 }
 
-/* ===== Etiqueta Muestra ===== */
-
+/* Etiqueta Muestra */
 .playlist-artist-row {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .playlist-label {
-    display: inline-block;
-
-    padding: 3px 7px;
-
-    border-radius: 3px;
-
-    background: rgba(0, 0, 0, 0.22);
-
-    color: white;
-
-    font-size: 11px;
-
-    font-weight: 500;
-
-    line-height: 1.2;
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.22);
+  color: white;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
 }
 
-/* Save on Spotify - estilo minimalista */
+/* Save on Spotify */
 .spotify-link {
-    color: #ffffff !important;
-    font-size: 14px;
-    font-weight: 400;
-    background: none;
-    border: none;
-    padding: 0;
-    text-decoration: none;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 400;
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: none;
 }
 
 .spotify-link:hover {
-    color: #ffffff !important;
-    text-decoration: underline;
+  color: #ffffff !important;
+  text-decoration: underline;
 }
 
 .spotify-link:visited {
-    color: #ffffff !important;
+  color: #ffffff !important;
 }
 
-   .spotify-save-text {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
+.spotify-save-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff !important;
+  text-decoration: none;
 }
-   
+
+.spotify-save-text:hover {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+}
+
 .spotify-save-text .spotify-plus {
-    width: 22px !important;
-    height: 22px !important;
-    border: 2px solid #ffffff !important;
-    border-radius: 50% !important;
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    font-size: 18px !important;
-    font-weight: 400 !important;
-    line-height: 1 !important;
-    box-sizing: border-box !important;
-}   
-   
-.spotify-plus {
-    width: 22px;
-    height: 22px;
-    border: 2px solid #fff;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-    font-weight: 400;
-    line-height: 1;
+  width: 22px !important;
+  height: 22px !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
 }
 
+.spotify-plus {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+}
 
-/* Ajuste específico para móvil horizontal */
+/* =========================================================
+   MÓVIL HORIZONTAL
+   ========================================================= */
+
+@media (min-width: 769px) and (max-width: 932px) and (orientation: landscape) {
+
+  body.playlist-page .playlist-header-bar {
+    height: 110px !important;
+  }
+
+  body.playlist-page .playlist-header-bar .brand-emblem {
+    width: 135px !important;
+    min-width: 135px;
+    max-width: 135px !important;
+    height: 75px !important;
+    max-height: 75px;
+    object-position: center 43%;
+    margin: 0;
+    flex-basis: 75px;
+  }
+
+  body.playlist-page .playlist-header-bar .main-menu {
+    gap: 16px;
+    margin-top: -2px;
+  }
+
+  body.playlist-page .playlist-header-bar .main-menu a {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  body.playlist-page .playlist-header-bar .social-icons {
+    top: 50%;
+    right: 12px;
+    left: auto;
+    transform: translateY(-50%);
+    gap: 6px;
+  }
+
+  body.playlist-page .playlist-header-bar .social-icons img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
 @media (max-width: 932px) and (orientation: landscape) {
 
   html,
