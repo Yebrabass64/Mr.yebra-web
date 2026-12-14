@@ -1,5 +1,6 @@
-
-/* ======== FONDO DE CONTACTO ======== */
+/* =========================================================
+   CONTACT - FONDO Y BASE
+   ========================================================= */
 
 html {
   width: 100%;
@@ -13,18 +14,16 @@ html {
 body.contacto-page {
   position: relative;
   isolation: isolate;
-
   width: 100%;
   min-height: 100vh;
   margin: 0;
+  padding: 0;
   box-sizing: border-box;
-
   background: transparent;
-  font-family: 'Orbitron', sans-serif;
   color: #fff;
+  font-family: 'Orbitron', sans-serif;
 }
 
-/* Fondo negro a pantalla completa */
 body.contacto-page::before {
   content: "";
   position: fixed;
@@ -33,25 +32,246 @@ body.contacto-page::before {
   background: #000;
 }
 
-/* ======== CONTENEDOR PRINCIPAL ======== */
+/* =========================================================
+   CABECERA - MISMAS MEDIDAS APROBADAS EN HOME
+   ========================================================= */
+
+body.contacto-page .contacto-header {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  height: 140px !important;
+  min-height: 140px !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+  background: #000 !important;
+  z-index: 10;
+}
+
+/* Emblema: límites explícitos para evitar que se expanda */
+body.contacto-page .contacto-header img.brand-emblem {
+  display: block !important;
+  position: relative !important;
+  flex: 0 0 100px !important;
+  width: 220px !important;
+  min-width: 220px !important;
+  max-width: 220px !important;
+  height: 100px !important;
+  min-height: 100px !important;
+  max-height: 100px !important;
+  margin: 8px 0 0 !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+  object-position: center 48% !important;
+  transform: none !important;
+}
+
+/* Menú */
+body.contacto-page .contacto-header nav.main-menu {
+  position: static !important;
+  display: flex !important;
+  flex: 0 0 auto !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: nowrap !important;
+  width: 100% !important;
+  margin: 15px 0 0 !important;
+  padding: 0 !important;
+  gap: 30px !important;
+  background: transparent !important;
+}
+
+body.contacto-page .contacto-header nav.main-menu a {
+  display: inline-block;
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 12px !important;
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+body.contacto-page .contacto-header nav.main-menu a.active {
+  color: orange;
+}
+
+/* Redes sociales */
+body.contacto-page .contacto-header .social-icons {
+  position: absolute !important;
+  top: 50% !important;
+  right: 20px !important;
+  left: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 16px !important;
+  margin: 0 !important;
+  transform: translateY(-50%) !important;
+  z-index: 3;
+}
+
+body.contacto-page .contacto-header .social-icons img {
+  display: block !important;
+  width: 20px !important;
+  height: 20px !important;
+  max-width: 20px !important;
+}
+
+/* Hamburguesa oculta en escritorio */
+body.contacto-page .contacto-header .menu-toggle {
+  display: none !important;
+}
+
+/* =========================================================
+   MÓVIL VERTICAL Y TABLET
+   ========================================================= */
+
+@media (max-width: 768px) {
+  body.contacto-page .contacto-header {
+    height: 120px !important;
+    min-height: 120px !important;
+    justify-content: center !important;
+  }
+
+  body.contacto-page .contacto-header img.brand-emblem {
+    flex-basis: 110px !important;
+    width: 190px !important;
+    min-width: 190px !important;
+    max-width: 190px !important;
+    height: 110px !important;
+    min-height: 110px !important;
+    max-height: 110px !important;
+    margin: 0 !important;
+    object-position: center 43% !important;
+  }
+
+  body.contacto-page .contacto-header nav.main-menu {
+    display: none !important;
+    position: absolute !important;
+    top: 100% !important;
+    right: 15px !important;
+    left: auto !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 15px !important;
+    gap: 16px !important;
+    background: #000 !important;
+    z-index: 5;
+  }
+
+  body.contacto-page .contacto-header nav.main-menu.active {
+    display: flex !important;
+  }
+
+  body.contacto-page .contacto-header .menu-toggle {
+    position: absolute !important;
+    top: 18px !important;
+    right: 18px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    z-index: 6;
+  }
+
+  body.contacto-page .contacto-header .menu-toggle div {
+    width: 25px;
+    height: 3px;
+    background: #fff;
+  }
+
+  body.contacto-page .contacto-header .social-icons {
+    top: 50% !important;
+    right: auto !important;
+    left: 15px !important;
+    gap: 9px !important;
+  }
+
+  body.contacto-page .contacto-header .social-icons img {
+    width: 17px !important;
+    height: 17px !important;
+    max-width: 17px !important;
+  }
+}
+
+/* =========================================================
+   MÓVIL / TABLET HORIZONTAL
+   ========================================================= */
+
+@media (min-width: 769px) and (max-width: 932px) and (orientation: landscape) {
+  body.contacto-page .contacto-header {
+    height: 110px !important;
+    min-height: 110px !important;
+  }
+
+  body.contacto-page .contacto-header img.brand-emblem {
+    flex-basis: 75px !important;
+    width: 135px !important;
+    min-width: 135px !important;
+    max-width: 135px !important;
+    height: 75px !important;
+    min-height: 75px !important;
+    max-height: 75px !important;
+    margin: 0 !important;
+    object-position: center 43% !important;
+  }
+
+  body.contacto-page .contacto-header nav.main-menu {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 16px !important;
+    margin-top: -2px !important;
+  }
+
+  body.contacto-page .contacto-header nav.main-menu a {
+    font-size: 10px !important;
+    letter-spacing: 0;
+  }
+
+  body.contacto-page .contacto-header .social-icons {
+    top: 50% !important;
+    right: 12px !important;
+    left: auto !important;
+    gap: 6px !important;
+  }
+
+  body.contacto-page .contacto-header .social-icons img {
+    width: 16px !important;
+    height: 16px !important;
+    max-width: 16px !important;
+  }
+}
+
+/* =========================================================
+   CONTENIDO PRINCIPAL
+   ========================================================= */
 
 .contacto-wrapper {
-  padding-top: 140px;
-  padding-bottom: 40px;
+  padding: 40px 0;
 }
 
 .contacto-layout {
-  max-width: 1200px;
-  margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 48px;
   align-items: start;
+  gap: 48px;
+  max-width: 1200px;
+  margin: 0 auto;
   padding: 0 24px;
+  box-sizing: border-box;
 }
 
-/* ======== FOTOGRAFÍA INTEGRADA ======== */
-
+/* Fotografía */
 .contacto-foto {
   display: flex;
   align-items: flex-start;
@@ -60,21 +280,17 @@ body.contacto-page::before {
 }
 
 .contacto-foto img {
+  display: block;
   width: 100%;
   height: auto;
-  display: block;
-
   border-radius: 0;
-
   filter: grayscale(100%) brightness(0.75) contrast(1.08);
-
   -webkit-mask-image: radial-gradient(
     ellipse at center,
     #000 48%,
     rgba(0,0,0,0.85) 65%,
     transparent 100%
   );
-
   mask-image: radial-gradient(
     ellipse at center,
     #000 48%,
@@ -83,50 +299,42 @@ body.contacto-page::before {
   );
 }
 
-/* ======== FORMULARIO SIN PANEL ======== */
-
+/* Formulario */
 .contacto-form {
-  background: transparent;
   padding: 35px;
+  background: transparent;
   border-radius: 0;
 }
 
-/* TÍTULO */
-
 .contacto-form h1 {
-  font-family: 'Orbitron', sans-serif;
-  font-size: 2.3rem;
-  letter-spacing: 2px;
-  line-height: 1.1;
   margin-bottom: 24px;
   color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.3rem;
   font-weight: 400;
+  letter-spacing: 2px;
+  line-height: 1.1;
   text-shadow: none;
 }
-
-/* ETIQUETAS */
 
 .contacto-form label {
   display: block;
-  font-family: 'Orbitron', sans-serif;
-  font-weight: 400;
-  font-size: 15px;
   margin: 16px 0 8px;
   color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
   text-shadow: none;
 }
-
-/* TEXTOS AUXILIARES */
 
 .req {
-  font-weight: 400;
-  font-size: 13px;
   color: #aaa;
+  font-size: 13px;
+  font-weight: 400;
   text-shadow: none;
 }
 
-/* SUSCRIPCIÓN */
-
+/* Suscripción */
 .check-row {
   display: flex;
   align-items: center;
@@ -134,64 +342,58 @@ body.contacto-page::before {
   margin: 14px 0 6px;
 }
 
-.check-row .inline {
+.contacto-form .check-row .inline {
   display: inline;
   margin: 0;
-  font-family: 'Orbitron', sans-serif;
-  font-weight: 400;
-  font-size: 14px;
   color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
   text-shadow: none;
 }
 
-/* ======== CAMPOS ======== */
-
+/* Campos */
 .contacto-form input[type="text"],
 .contacto-form input[type="email"],
 .contacto-form textarea {
   width: 100%;
   box-sizing: border-box;
-  border: 1px solid #ccc;
-  background: #f3f4f5;
   padding: 16px 18px;
+  border: 1px solid #ccc;
   border-radius: 18px;
+  outline: none;
+  background: #f3f4f5;
+  color: #000;
   font-family: 'Merriweather', Georgia, serif;
   font-size: 16px;
-  outline: none;
-  color: #000;
   transition: all 0.3s ease;
 }
 
-/* EFECTO AL ENFOCAR */
-
 .contacto-form input:focus,
 .contacto-form textarea:focus {
-  background-color: #fff;
-  color: #222;
   border-color: #ff9800;
   outline: none;
+  background-color: #fff;
+  color: #222;
 }
-
-/* CASILLA DE SUSCRIPCIÓN */
 
 .contacto-form input[type="checkbox"] {
   flex-shrink: 0;
   accent-color: #ff9800;
 }
 
-/* ======== BOTÓN ======== */
-
+/* Botón */
 .btn-send {
   margin-top: 18px;
-  border: none;
   padding: 16px 30px;
+  border: none;
   border-radius: 26px;
-  font-family: 'Orbitron', sans-serif;
-  font-weight: 600;
-  font-size: 16px;
-  cursor: pointer;
   background: #ff9800;
   color: #000;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
   transition: background 0.3s ease;
 }
 
@@ -199,10 +401,11 @@ body.contacto-page::before {
   background: #e68900;
 }
 
-/* ======== RESPONSIVE ======== */
+/* =========================================================
+   TABLET Y MÓVIL
+   ========================================================= */
 
 @media (max-width: 900px) {
-
   .contacto-layout {
     grid-template-columns: 1fr;
   }
@@ -216,10 +419,17 @@ body.contacto-page::before {
   }
 }
 
-/* ======== MÓVIL HORIZONTAL ======== */
+@media (max-width: 768px) {
+  .contacto-wrapper {
+    padding-top: 30px;
+  }
+}
+
+/* =========================================================
+   MÓVIL HORIZONTAL
+   ========================================================= */
 
 @media (max-width: 932px) and (orientation: landscape) {
-
   html,
   body.contacto-page {
     width: 100%;
