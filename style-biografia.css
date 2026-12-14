@@ -13,13 +13,11 @@ html {
 body.biografia-page {
   position: relative;
   isolation: isolate;
-
   width: 100%;
   min-height: 100vh;
   margin: 0;
-  padding-top: 100px;
+  padding-top: 0;
   box-sizing: border-box;
-
   color: #fff;
   font-family: 'Orbitron', sans-serif;
   background: transparent;
@@ -34,7 +32,72 @@ body.biografia-page::before {
   background: #000;
 }
 
-/* ======== CONTENEDOR PRINCIPAL ======== */
+/* =========================================================
+   CABECERA MR. YEBRA - BIOGRAPHY
+   ========================================================= */
+
+body.biografia-page .biografia-header {
+  position: relative;
+  width: 100%;
+  height: 140px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: #000;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+/* EMBLEMA CENTRAL */
+
+body.biografia-page .brand-emblem {
+  display: block;
+  width: 220px;
+  height: 100px;
+  object-fit: cover;
+  object-position: center 48%;
+  margin: 8px 0 0;
+  flex-shrink: 0;
+}
+
+/* MENU CENTRADO DEBAJO DEL EMBLEMA */
+
+body.biografia-page .main-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  width: 100%;
+  margin: 15px 0 0;
+  padding: 0;
+  gap: 30px;
+}
+
+body.biografia-page .main-menu a {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* REDES SOCIALES */
+
+body.biografia-page .social-icons {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  z-index: 3;
+}
+
+/* =========================================================
+   CONTENEDOR PRINCIPAL
+   ========================================================= */
+
 .bio-container {
   width: 100%;
   max-width: 1200px;
@@ -43,32 +106,27 @@ body.biografia-page::before {
   padding: 40px 20px;
 }
 
-
 /* Título BIOGRAPHY */
+
 .bio-container h1 {
   display: inline-block;
   font-size: 2.3rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 3px;
   margin-bottom: 30px;
-
   color: #ffffff;
   text-align: left;
-
   background: transparent;
   padding: 10px 20px;
   border-radius: 0;
-
   text-shadow: none;
-
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
-
   border: none;
 }
 
+/* DISTRIBUCIÓN EN DOS COLUMNAS */
 
-/* ======== DISTRIBUCIÓN EN DOS COLUMNAS ======== */
 .bio-content {
   display: flex;
   justify-content: space-between;
@@ -78,29 +136,26 @@ body.biografia-page::before {
   box-sizing: border-box;
 }
 
-/* ======== TEXTO SIN PANEL ======== */
+/* TEXTO SIN PANEL */
+
 .bio-text {
   flex: 2;
   min-width: 0;
   box-sizing: border-box;
-
   font-size: 1.1rem;
   line-height: 1.7;
-
   background: transparent;
   color: #fff;
-
   padding: 35px;
   border-radius: 0;
-
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
-
   border: none;
   box-shadow: none;
 }
 
-/* Botón idiomas */
+/* BOTÓN IDIOMAS */
+
 .bio-text button {
   margin-top: 20px;
   padding: 10px 20px;
@@ -112,8 +167,8 @@ body.biografia-page::before {
   cursor: pointer;
 }
 
+/* FOTOGRAFÍA */
 
-/* ======== FOTOGRAFÍA ======== */
 .bio-image {
   flex: 1;
   min-width: 0;
@@ -132,9 +187,75 @@ body.biografia-page::before {
   border-radius: 10px;
 }
 
+/* TIPOGRAFÍA LIGERA */
 
-/* ======== VERSIÓN MÓVIL ======== */
+.bio-container h1,
+.bio-text,
+.bio-text p,
+.bio-text strong,
+.bio-text b {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 400;
+}
+
+/* =========================================================
+   MÓVIL VERTICAL
+   ========================================================= */
+
 @media (max-width: 768px) {
+
+  body.biografia-page .biografia-header {
+    height: 120px;
+    justify-content: center;
+  }
+
+  body.biografia-page .brand-emblem {
+    width: 190px;
+    height: 110px;
+    object-fit: cover;
+    object-position: center 43%;
+  }
+
+  body.biografia-page .main-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 15px;
+    width: auto;
+    margin: 0;
+    padding: 15px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    background: #000;
+    z-index: 5;
+  }
+
+  body.biografia-page .main-menu.active {
+    display: flex;
+  }
+
+  body.biografia-page .menu-toggle {
+    display: flex;
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 6;
+  }
+
+  body.biografia-page .social-icons {
+    top: 50%;
+    left: 15px;
+    right: auto;
+    transform: translateY(-50%);
+    gap: 9px;
+  }
+
+  body.biografia-page .social-icons img {
+    width: 17px;
+    height: 17px;
+  }
+
   .bio-content {
     display: block;
   }
@@ -155,8 +276,45 @@ body.biografia-page::before {
   }
 }
 
-/* Ajuste específico para móvil horizontal */
-@media (max-width: 932px) and (orientation: landscape) {
+/* =========================================================
+   MÓVIL Y TABLET EN HORIZONTAL
+   ========================================================= */
+
+@media (min-width: 769px) and (max-width: 932px) and (orientation: landscape) {
+
+  body.biografia-page .biografia-header {
+    height: 110px;
+  }
+
+  body.biografia-page .brand-emblem {
+    width: 135px;
+    height: 75px;
+    object-fit: cover;
+    object-position: center 43%;
+  }
+
+  body.biografia-page .main-menu {
+    gap: 16px;
+    margin-top: -2px;
+  }
+
+  body.biografia-page .main-menu a {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  body.biografia-page .social-icons {
+    top: 50%;
+    right: 12px;
+    left: auto;
+    transform: translateY(-50%);
+    gap: 6px;
+  }
+
+  body.biografia-page .social-icons img {
+    width: 16px;
+    height: 16px;
+  }
 
   html,
   body.biografia-page {
@@ -170,14 +328,4 @@ body.biografia-page::before {
     inset: 0;
     background: #000;
   }
-}
-
-/* Tipografía ligera de Biography */
-.bio-container h1,
-.bio-text,
-.bio-text p,
-.bio-text strong,
-.bio-text b {
-  font-family: 'Orbitron', sans-serif;
-  font-weight: 400;
 }
