@@ -2,6 +2,19 @@ html {
   scrollbar-gutter: stable;
 }
 
+/* Evitar que las cabeceras nuevas muestren el diseño antiguo */
+.top-bar.musica-header,
+.top-bar.visuals-header,
+.top-bar.playlist-header-bar,
+.top-bar.biografia-header,
+.top-bar.contacto-header,
+.index-header {
+  position: relative;
+  top: auto;
+  left: auto;
+  height: auto;
+}
+
 /* ======== HEADER / TOP BAR ======== */
 .top-bar {
   position: fixed;
