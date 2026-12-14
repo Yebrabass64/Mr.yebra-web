@@ -30,100 +30,217 @@ body.contacto-page::before {
   background: #000;
 }
 
+
 /* =========================================================
    CABECERA MR. YEBRA - CONTACT
    ========================================================= */
 
-body.contacto-page .contacto-header {
+body.contacto-page header.contacto-header {
   position: relative !important;
-  top: auto;
-  left: auto;
-  width: 100%;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
   height: 140px !important;
-  padding: 0 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  background: #000;
-  box-sizing: border-box;
-  overflow: visible;
+  min-height: 140px !important;
+  padding: 0 20px !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  background: #000 !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
   z-index: 10;
 }
 
-/* Emblema central */
-body.contacto-page .contacto-header .brand-emblem {
-  display: block;
-  position: static;
+/* EMBLEMA */
+body.contacto-page header.contacto-header > img.brand-emblem {
+  display: block !important;
+  position: static !important;
   width: 220px !important;
-  min-width: 220px;
+  min-width: 220px !important;
   max-width: 220px !important;
   height: 100px !important;
-  max-height: 100px;
-  object-fit: cover;
-  object-position: center 48%;
-  margin: 8px 0 0;
-  padding: 0;
-  flex: 0 0 100px;
-  transform: none;
+  min-height: 100px !important;
+  max-height: 100px !important;
+  object-fit: cover !important;
+  object-position: center 48% !important;
+  margin: 8px 0 0 !important;
+  padding: 0 !important;
+  flex: 0 0 100px !important;
+  transform: none !important;
+}
+
+/* MENÚ */
+body.contacto-page header.contacto-header > nav.main-menu {
+  position: static !important;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  width: 100% !important;
+  margin: 15px 0 0 !important;
+  padding: 0 !important;
+  gap: 30px !important;
+  background: transparent !important;
   z-index: 2;
 }
 
-/* Menú centrado debajo del emblema */
-body.contacto-page .contacto-header .main-menu {
-  position: static;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  width: 100%;
-  margin: 15px 0 0;
-  padding: 0;
-  gap: 30px;
-  background: transparent;
-  border-radius: 0;
-  z-index: 2;
-}
-
-body.contacto-page .contacto-header .main-menu a {
+body.contacto-page header.contacto-header > nav.main-menu a {
   color: #fff;
-  text-decoration: none;
   font-family: 'Orbitron', sans-serif;
-  font-size: 12px;
+  font-size: 12px !important;
   font-weight: 400;
   letter-spacing: 1px;
   line-height: 1;
   white-space: nowrap;
+  text-decoration: none;
 }
 
-body.contacto-page .contacto-header .main-menu a.active {
+body.contacto-page header.contacto-header > nav.main-menu a.active {
   color: orange;
 }
 
-/* Redes sociales */
-body.contacto-page .contacto-header .social-icons {
-  position: absolute;
-  top: 50%;
-  right: 20px;
-  left: auto;
-  transform: translateY(-50%);
-  display: flex;
+/* REDES SOCIALES */
+body.contacto-page header.contacto-header > .social-icons {
+  position: absolute !important;
+  top: 50% !important;
+  right: 20px !important;
+  left: auto !important;
+  transform: translateY(-50%) !important;
+  display: flex !important;
   align-items: center;
   gap: 16px;
   z-index: 3;
 }
 
-body.contacto-page .contacto-header .social-icons img {
-  width: 20px;
-  height: 20px;
-  max-width: none;
+body.contacto-page header.contacto-header .social-icons img {
   display: block;
+  width: 20px !important;
+  height: 20px !important;
 }
 
-/* Menú hamburguesa oculto en escritorio */
-body.contacto-page .contacto-header .menu-toggle {
-  display: none;
+/* HAMBURGUESA */
+body.contacto-page header.contacto-header > .menu-toggle {
+  display: none !important;
+}
+
+/* TABLET Y MÓVIL */
+@media (max-width: 768px) {
+
+  body.contacto-page header.contacto-header {
+    height: 120px !important;
+    min-height: 120px !important;
+    justify-content: center !important;
+  }
+
+  body.contacto-page header.contacto-header > img.brand-emblem {
+    width: 190px !important;
+    min-width: 190px !important;
+    max-width: 190px !important;
+    height: 110px !important;
+    min-height: 110px !important;
+    max-height: 110px !important;
+    object-position: center 43% !important;
+    margin: 0 !important;
+    flex-basis: 110px !important;
+  }
+
+  body.contacto-page header.contacto-header > nav.main-menu {
+    display: none !important;
+    position: absolute !important;
+    top: 100% !important;
+    right: 15px !important;
+    left: auto !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 15px !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 16px !important;
+    background: #000 !important;
+    z-index: 5;
+  }
+
+  body.contacto-page header.contacto-header > nav.main-menu.active {
+    display: flex !important;
+  }
+
+  body.contacto-page header.contacto-header > .menu-toggle {
+    display: flex !important;
+    position: absolute !important;
+    top: 18px !important;
+    right: 18px !important;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 6;
+  }
+
+  body.contacto-page header.contacto-header > .menu-toggle div {
+    width: 25px;
+    height: 3px;
+    background: #fff;
+  }
+
+  body.contacto-page header.contacto-header > .social-icons {
+    top: 50% !important;
+    left: 15px !important;
+    right: auto !important;
+    transform: translateY(-50%) !important;
+    gap: 9px;
+  }
+
+  body.contacto-page header.contacto-header .social-icons img {
+    width: 17px !important;
+    height: 17px !important;
+  }
+}
+
+/* MÓVIL HORIZONTAL */
+@media (min-width: 769px) and (max-width: 932px) and (orientation: landscape) {
+
+  body.contacto-page header.contacto-header {
+    height: 110px !important;
+    min-height: 110px !important;
+  }
+
+  body.contacto-page header.contacto-header > img.brand-emblem {
+    width: 135px !important;
+    min-width: 135px !important;
+    max-width: 135px !important;
+    height: 75px !important;
+    min-height: 75px !important;
+    max-height: 75px !important;
+    object-position: center 43% !important;
+    margin: 0 !important;
+    flex-basis: 75px !important;
+  }
+
+  body.contacto-page header.contacto-header > nav.main-menu {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 16px !important;
+    margin-top: -2px !important;
+  }
+
+  body.contacto-page header.contacto-header > nav.main-menu a {
+    font-size: 10px !important;
+    letter-spacing: 0;
+  }
+
+  body.contacto-page header.contacto-header > .social-icons {
+    top: 50% !important;
+    right: 12px !important;
+    left: auto !important;
+    gap: 6px;
+  }
+
+  body.contacto-page header.contacto-header .social-icons img {
+    width: 16px !important;
+    height: 16px !important;
+  }
 }
 
 /* =========================================================
