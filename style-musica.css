@@ -131,9 +131,11 @@ body.musica-page .musica-header .menu-toggle {
 /* ======== CONTENEDOR GENERAL ======== */
 
 .musica-container {
-  padding: 40px 20px 40px;
+  padding: 40px 30px 60px;
   text-align: center;
   box-sizing: border-box;
+  max-width: 1300px;
+  margin: 0 auto;
 }
 
 /* ======== TÍTULO PRINCIPAL ======== */
@@ -149,65 +151,85 @@ body.musica-page .musica-header .menu-toggle {
   letter-spacing: 2px;
 }
 
-/* ======== GRID DE SENCILLOS ======== */
+/* =========================================================
+   GALERÍA DE SENCILLOS
+   ========================================================= */
 
 .grid-sencillos {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 40px;
-  max-width: 1000px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 42px 28px;
+  max-width: 1200px;
   margin: 0 auto;
 }
 
-/* ======== CADA SENCILLO ======== */
-
+/* Cada sencillo: sin marco ni tarjeta */
 .sencillo {
-  background: rgba(255, 255, 255, 0.12);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  padding: 15px;
-  border-radius: 16px;
-  border: 1px solid rgba(255,255,255,0.20);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
   text-align: center;
 }
 
+/* Portadas */
 .sencillo img {
-  width: 100%;
-  max-width: 360px;
-  border-radius: 8px;
   display: block;
-  margin: 0 auto 10px;
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  border-radius: 2px;
+  margin: 0 auto 12px;
 }
 
-/* ======== TÍTULO DE CADA SENCILLO ======== */
-
+/* Título de cada sencillo */
 .sencillo h2 {
   font-family: 'Orbitron', sans-serif;
-  font-size: 1.1rem;
+  font-size: 0.9rem;
   color: #ffffff;
   font-weight: 400;
-  margin: 8px 0;
+  margin: 10px 0 12px;
+  line-height: 1.4;
 }
 
-/* ======== BOTÓN ESCUCHAR ======== */
-
+/* Botón Listen */
 .btn-listen {
   background: #ff9800;
   color: black;
   text-decoration: none;
-  padding: 6px 18px;
+  padding: 6px 16px;
   border-radius: 20px;
   font-family: 'Orbitron', sans-serif;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   font-weight: 400;
-  margin-top: 6px;
+  margin-top: 4px;
   display: inline-block;
   transition: background 0.3s ease;
 }
 
 .btn-listen:hover {
   background: #e68900;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+  .grid-sencillos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 38px 22px;
+  }
+
+  .sencillo img {
+    max-width: 190px;
+  }
 }
 
 /* =========================================================
@@ -287,17 +309,31 @@ body.musica-page .musica-header .menu-toggle {
   }
 
   .musica-container {
-    padding: 40px 15px;
+    padding: 35px 18px 50px;
   }
 
   .discografia-title {
     font-size: 32px;
-    margin-bottom: 30px;
+    margin-bottom: 35px;
   }
 
   .grid-sencillos {
-    grid-template-columns: 1fr;
-    gap: 25px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 18px;
+  }
+
+  .sencillo img {
+    max-width: 100%;
+  }
+
+  .sencillo h2 {
+    font-size: 0.8rem;
+    margin: 8px 0 10px;
+  }
+
+  .btn-listen {
+    font-size: 0.75rem;
+    padding: 6px 14px;
   }
 }
 
