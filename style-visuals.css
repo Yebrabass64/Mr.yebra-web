@@ -221,106 +221,64 @@ body.visuals-page .visuals-header .menu-toggle {
 
 /* =========================================================
    VARIACIONES DE TAMAÑO Y POSICIÓN
+   Se conserva la composición asimétrica de la galería.
    ========================================================= */
 
-/* 1. Mirage: imagen protagonista */
-.visuals-container > .visual-item:nth-of-type(1) {
+/* 1. Mirage in the Sky */
+.visual-mirage {
   justify-content: flex-start;
   padding-left: 7%;
   gap: 55px;
 }
+.visual-mirage .visual-image img { width: 310px; }
 
-.visuals-container > .visual-item:nth-of-type(1) .visual-image img {
-  width: 310px;
-}
-
-/* 2. A Journey Beyond: más pequeño y desplazado */
-.visuals-container > .visual-item:nth-of-type(2) {
+/* 2. A House in the Stars */
+.visual-house {
   justify-content: flex-end;
   padding-right: 9%;
   gap: 45px;
 }
+.visual-house .visual-image img { width: 245px; }
 
-.visuals-container > .visual-item:nth-of-type(2) .visual-image img {
-  width: 245px;
-}
-
-/* 3. Parallel Gravity: vuelve a la izquierda */
-.visuals-container > .visual-item:nth-of-type(3) {
+/* 3. A Journey Beyond */
+.visual-journey {
   justify-content: flex-start;
   padding-left: 16%;
   gap: 60px;
 }
+.visual-journey .visual-image img { width: 275px; }
 
-.visuals-container > .visual-item:nth-of-type(3) .visual-image img {
-  width: 275px;
-}
-
-/* 4. Continuous Pulse: imagen más grande */
-.visuals-container > .visual-item:nth-of-type(4) {
+/* 4. Party at the Comet */
+.visual-party {
   justify-content: flex-end;
   padding-right: 7%;
   gap: 55px;
 }
+.visual-party .visual-image img { width: 325px; }
 
-.visuals-container > .visual-item:nth-of-type(4) .visual-image img {
-  width: 325px;
-}
-
-/* 5. Harmonic Dimension */
-.visuals-container > .visual-item:nth-of-type(5) {
+/* 5. At the Court of King Yebra */
+.visual-court {
   justify-content: flex-start;
   padding-left: 5%;
   gap: 65px;
 }
+.visual-court .visual-image img { width: 250px; }
 
-.visuals-container > .visual-item:nth-of-type(5) .visual-image img {
-  width: 250px;
-}
-
-/* 6. Daisy's Magical Dream */
-.visuals-container > .visual-item:nth-of-type(6) {
+/* 6. Parallel Gravity */
+.visual-parallel {
   justify-content: flex-end;
   padding-right: 15%;
   gap: 50px;
 }
+.visual-parallel .visual-image img { width: 290px; }
 
-.visuals-container > .visual-item:nth-of-type(6) .visual-image img {
-  width: 290px;
-}
-
-/* 7. At the Court of King Yebra */
-.visuals-container > .visual-item:nth-of-type(7) {
+/* 7. Daisy's Magical Dream */
+.visual-daisy {
   justify-content: flex-start;
   padding-left: 12%;
   gap: 55px;
 }
-
-.visuals-container > .visual-item:nth-of-type(7) .visual-image img {
-  width: 320px;
-}
-
-/* 8. Party at the Comet */
-.visuals-container > .visual-item:nth-of-type(8) {
-  justify-content: flex-end;
-  padding-right: 6%;
-  gap: 65px;
-}
-
-.visuals-container > .visual-item:nth-of-type(8) .visual-image img {
-  width: 255px;
-}
-
-/* 9. A House in the Stars */
-.visuals-container > .visual-item:nth-of-type(9) {
-  justify-content: flex-start;
-  padding-left: 20%;
-  gap: 50px;
-}
-
-.visuals-container > .visual-item:nth-of-type(9) .visual-image img {
-  width: 285px;
-}
+.visual-daisy .visual-image img { width: 320px; }
 
 /* =========================================================
    SECCIÓN BEHIND THE PROJECT
@@ -336,27 +294,13 @@ body.visuals-page .visuals-header .menu-toggle {
   color: #fff;
 }
 
-/* 10. Spotify Wrapped */
-.visuals-container > .visual-item:nth-of-type(10) {
+/* Spotify Wrapped 2025: se conserva su posición y tamaño */
+.visual-wrapped {
   justify-content: flex-end;
   padding-right: 13%;
   gap: 55px;
 }
-
-.visuals-container > .visual-item:nth-of-type(10) .visual-image img {
-  width: 300px;
-}
-
-/* 11. In the Studio */
-.visuals-container > .visual-item:nth-of-type(11) {
-  justify-content: flex-start;
-  padding-left: 9%;
-  gap: 65px;
-}
-
-.visuals-container > .visual-item:nth-of-type(11) .visual-image img {
-  width: 270px;
-}
+.visual-wrapped .visual-image img { width: 300px; }
 
 /* =========================================================
    TABLET
