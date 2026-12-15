@@ -164,6 +164,12 @@ body.visuals-page .visuals-header .menu-toggle {
   margin-bottom: 105px;
 }
 
+/* Alternar la posición de imagen y texto en escritorio.
+   Wrapped 2025 se mantiene exactamente como estaba. */
+.visual-item.reverse:not(.visual-wrapped) {
+  flex-direction: row-reverse;
+}
+
 /* Imágenes sin marcos */
 .visual-image {
   flex: 0 0 auto;
