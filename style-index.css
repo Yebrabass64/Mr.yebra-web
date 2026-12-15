@@ -31,7 +31,7 @@ body.index-page {
   border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 18px;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
-  padding: 18px 28px 20px;
+  padding: 18px 28px 58px;
   text-align: center;
 }
 
@@ -129,7 +129,7 @@ body.index-page {
 
 @media (max-width: 480px) {
   .hero-content {
-    padding: 14px 16px 16px;
+    padding: 14px 16px 54px;
   }
 
   .hero-content .tagline {
@@ -150,7 +150,7 @@ body.index-page {
 
 @media (max-width: 360px) {
   .hero-content {
-    padding: 12px 14px;
+    padding: 12px 14px 52px;
   }
 
   .hero-content .song-title {
