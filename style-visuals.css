@@ -447,6 +447,11 @@ body.visuals-page .visuals-header .menu-toggle {
     text-align: center;
   }
 
+    /* En móvil, todas las visuales deben apilarse verticalmente */
+  .visual-item.reverse:not(.visual-wrapped) {
+    flex-direction: column;
+  }
+  
   .visual-image {
     width: 100%;
   }
