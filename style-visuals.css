@@ -286,6 +286,18 @@ body.visuals-page .visuals-header .menu-toggle {
 }
 .visual-daisy .visual-image img { width: 320px; }
 
+/* 8. Harmonic Dimension */
+.visual-harmonic {
+  justify-content: flex-end;
+  padding-right: 9%;
+  gap: 50px;
+}
+
+.visual-harmonic .visual-image img {
+  width: 300px;
+}
+
+
 /* =========================================================
    SECCIÓN BEHIND THE PROJECT
    ========================================================= */
