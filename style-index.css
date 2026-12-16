@@ -406,4 +406,19 @@ body.index-page .hero {
   }
 }
 
+/* Botón de sonido: mejorar contraste y visibilidad */
+#audio-toggle {
+  background: rgba(0, 0, 0, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.18);
+  opacity: 1;
+}
 
+#audio-toggle svg {
+  stroke: #ffffff;
+}
+
+#audio-toggle:hover {
+  background: rgba(255, 152, 0, 0.95);
+  border-color: #ffffff;
+}
