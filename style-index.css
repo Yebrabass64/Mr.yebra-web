@@ -418,7 +418,8 @@ body.index-page .hero {
 
 #audio-toggle svg {
   stroke: #ffffff !important;
-  filter: drop-shadow(0 0 3px #ffffff);
+  stroke-width: 2.4;
+  filter: drop-shadow(0 0 2px rgba(255,255,255,0.9));
 }
 
 #audio-toggle:hover {
