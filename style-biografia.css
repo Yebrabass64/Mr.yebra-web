@@ -62,7 +62,7 @@ body.biografia-page .brand-emblem {
   flex-shrink: 0;
 }
 
-/* MENU CENTRADO DEBAJO DEL EMBLEMA */
+/* MENU CENTRADO */
 
 body.biografia-page .main-menu {
   display: flex;
@@ -103,99 +103,147 @@ body.biografia-page .social-icons {
   max-width: 1200px;
   box-sizing: border-box;
   margin: 0 auto;
-  padding: 40px 20px;
+  padding: 40px 30px 90px;
 }
 
-/* Título BIOGRAPHY */
+/* TÍTULO PRINCIPAL */
 
-.bio-container h1 {
+.bio-container > h1 {
   display: inline-block;
   font-size: 2.3rem;
   font-weight: 400;
   letter-spacing: 3px;
-  margin-bottom: 30px;
-  color: #ffffff;
-  text-align: left;
-  background: transparent;
+  margin: 0 0 45px;
   padding: 10px 20px;
-  border-radius: 0;
-  text-shadow: none;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-  border: none;
+  color: #fff;
+  text-align: left;
 }
 
-/* DISTRIBUCIÓN EN DOS COLUMNAS */
+/* =========================================================
+   PRESENTACIÓN INICIAL
+   ========================================================= */
 
-.bio-content {
+.bio-intro {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 40px;
+  gap: 45px;
   width: 100%;
-  box-sizing: border-box;
+  margin-bottom: 65px;
 }
 
-/* TEXTO SIN PANEL */
-
-.bio-text {
+.bio-intro-text {
   flex: 2;
   min-width: 0;
-  box-sizing: border-box;
-  font-size: 1.1rem;
-  line-height: 1.7;
-  background: transparent;
-  color: #fff;
-  padding: 35px;
-  border-radius: 0;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-  border: none;
-  box-shadow: none;
 }
 
-/* BOTÓN IDIOMAS */
-
-.bio-text button {
-  margin-top: 20px;
-  padding: 10px 20px;
-  border: none;
-  background: #ff9800;
-  color: black;
-  font-weight: bold;
-  border-radius: 5px;
-  cursor: pointer;
+.bio-intro-text h2,
+.bio-section h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 1px;
+  color: #fff;
+  margin: 0 0 25px;
 }
 
 /* FOTOGRAFÍA */
 
 .bio-image {
-  flex: 1;
+  flex: 0 0 32%;
   min-width: 0;
   display: flex;
   justify-content: center;
   align-items: flex-start;
+  padding-top: 5px;
 }
 
 .bio-image img {
   display: block;
   width: 100%;
   height: auto;
-  transform: scale(1.08);
-  transform-origin: left top;
   object-fit: cover;
   border-radius: 10px;
 }
 
-/* TIPOGRAFÍA LIGERA */
+/* =========================================================
+   TEXTO Y PÁRRAFOS
+   ========================================================= */
 
-.bio-container h1,
-.bio-text,
-.bio-text p,
-.bio-text strong,
-.bio-text b {
+.bio-container p {
   font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
   font-weight: 400;
+  line-height: 1.85;
+  color: #fff;
+  margin: 0 0 22px;
+}
+
+.bio-container strong {
+  font-weight: 700;
+  color: #fff;
+}
+
+/* =========================================================
+   APARTADOS DE LA BIOGRAFÍA
+   ========================================================= */
+
+.bio-section {
+  width: 100%;
+  margin: 0 0 65px;
+  padding-top: 5px;
+}
+
+.bio-section h2 {
+  margin-bottom: 25px;
+}
+
+/* Recorrido por las canciones */
+
+.track-history {
+  margin: 30px 0;
+  padding-left: 22px;
+  border-left: 2px solid rgba(255, 152, 0, 0.65);
+}
+
+.track-history p {
+  margin-bottom: 27px;
+}
+
+.track-history strong {
+  display: inline-block;
+  margin-bottom: 5px;
+  color: #ffb13b;
+}
+
+/* =========================================================
+   BOTÓN DE IDIOMA
+   ========================================================= */
+
+#toggle-lang {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 11px 23px;
+  border: none;
+  background: #ff9800;
+  color: #000;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#toggle-lang:hover {
+  background: #e68900;
+}
+
+/* Control de los idiomas */
+
+.bio-language[hidden] {
+  display: none !important;
 }
 
 /* =========================================================
@@ -256,23 +304,67 @@ body.biografia-page .social-icons {
     height: 17px;
   }
 
-  .bio-content {
-    display: block;
+  .bio-container {
+    padding: 35px 22px 65px;
+  }
+
+  .bio-container > h1 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    padding: 8px 0;
+  }
+
+  .bio-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 50px;
+  }
+
+  .bio-intro-text {
+    width: 100%;
+  }
+
+  .bio-intro-text h2,
+  .bio-section h2 {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
   }
 
   .bio-image {
-    margin: 20px auto;
-    text-align: center;
+    width: 100%;
+    max-width: 340px;
+    flex: none;
+    margin: 0 auto;
   }
 
   .bio-image img {
-    max-width: 80%;
+    width: 100%;
     height: auto;
   }
 
-  .bio-text {
-    font-size: 1rem;
-    line-height: 1.5;
+  .bio-container p {
+    font-size: 0.91rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .bio-section {
+    margin-bottom: 50px;
+  }
+
+  .track-history {
+    padding-left: 15px;
+    margin: 25px 0;
+  }
+
+  .track-history p {
+    margin-bottom: 25px;
+  }
+
+  #toggle-lang {
+    margin-top: 0;
   }
 }
 
@@ -327,5 +419,10 @@ body.biografia-page .social-icons {
     position: fixed;
     inset: 0;
     background: #000;
+  }
+
+  .bio-container {
+    padding-left: 25px;
+    padding-right: 25px;
   }
 }
