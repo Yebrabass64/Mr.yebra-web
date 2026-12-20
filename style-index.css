@@ -169,7 +169,7 @@ body.index-page {
 #audio-toggle {
   position: absolute;
   right: 10px;
-  bottom: 0px;
+  bottom: 5px;
   width: 42px;
   height: 42px;
   border: 1px solid rgba(255,255,255,0.12);
