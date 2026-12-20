@@ -25,12 +25,12 @@ body.index-page {
 
 .hero-content {
   position: relative;
-  background: rgba(255, 255, 255, 0.06);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 18px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.28);
   padding: 18px 28px 52px;
   text-align: center;
 }
@@ -40,13 +40,13 @@ body.index-page {
 .hero-content .latest-release {
   font-family: 'Orbitron', sans-serif;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 3px;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.85);
+  color: #ffffff;
+  text-shadow: 0 0 5px rgba(255,255,255,0.35);
   margin: 0 0 2px;
 }
-
 /* TAGLINE */
 
 .hero-content .tagline {
@@ -79,12 +79,12 @@ body.index-page {
 
 .hero-content .release-date {
   font-family: 'Orbitron', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
+  font-size: 12px;
+  font-weight: 600;
   letter-spacing: 1.5px;
-  color: rgba(255,255,255,0.95);
+  color: #ffffff;
   margin: 8px 0 0;
-  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+  text-shadow: 0 0 5px rgba(255,255,255,0.4);
 }
 
 /* BOTON ESCUCHAR */
@@ -169,7 +169,7 @@ body.index-page {
 #audio-toggle {
   position: absolute;
   right: 10px;
-  bottom: 10px;
+  bottom: 0px;
   width: 42px;
   height: 42px;
   border: 1px solid rgba(255,255,255,0.12);
