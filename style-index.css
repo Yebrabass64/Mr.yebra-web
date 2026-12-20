@@ -419,3 +419,25 @@ body.index-page .hero {
     height: calc(100vh - 110px);
   }
 }
+
+
+/* ======== SEPARACIÓN DE ICONOS DE REDES SOCIALES ======== */
+
+body.index-page .social-icons {
+  gap: 16px;
+}
+
+body.index-page .social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+/* MÓVIL */
+
+@media (max-width: 768px) {
+  body.index-page .social-icons {
+    gap: 12px;
+  }
+}
